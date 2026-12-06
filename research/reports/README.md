@@ -6,6 +6,7 @@
 - [第19報：不完全な辺費用情報の下での最小計測証明](vol19.md) — [コード](vol19/certificate.py)・[検算](vol19/test_certificate.py)・[集計](vol19/results.jsonl)
 - [第20報：適応的問い合わせ戦略の比較](vol20.md) — [コード・検算・完了条件](vol20/)
 - [第21報：競合経路の再利用と遅延求解](vol21.md) — [コード・実験結果](vol21/)
+- [第22報：異質な計測費用下の情報取得最適化](vol22.md) — [コード・実験結果](vol22/)
 - [ゲームデータ監査](../game-data-audit-2026-12-06.md)
 - [タイムデータ源調査](../timing-source-inventory-2026-12-06.md)
 
