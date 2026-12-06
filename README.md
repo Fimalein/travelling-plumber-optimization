@@ -2,6 +2,10 @@
 
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
+## Game data audit (2026-12-06)
+
+[Full audit](research/game-data-audit-2026-12-06.md): all 202 directed base-course connections match the mkw-pathgen dataset after one English-name normalization. Six specifically changed 1.9.0 VS legs are already present. Actual 1.9.1 gameplay, detailed current rules and timing compatibility remain unverified; no timing data were added.
+
 ## v0.7.1: quality audit
 
 Fixed data-tab feedback and added a direct calculate button; saved timed profiles now trigger optimization on restoration. Invalid share-link warnings survive asynchronous results. Stale worker messages are ignored, file-read errors are handled, and sub-millisecond observations are rejected. Added visible keyboard focus and narrow-screen layout rules.
