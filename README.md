@@ -2,6 +2,16 @@
 
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
+## v0.5: run assist and practice history
+
+- Start an active run from any generated route. Mark courses completed, optionally enter each actual leg time or use a manually started stopwatch. Stopwatch samples include wall-clock delays, menus and pauses; no game telemetry is collected.
+- Before driving the next leg, choose another connected unvisited course or avoid the planned next leg. The planner preserves the completed prefix, visits every remaining course once and preserves the finish. Infeasible or time-limited unsuccessful requests keep the existing route. Timed datasets use the assignment-relaxation solver; topology-only datasets use bounded feasibility search.
+- Accepted exclusions last for the active run and can be cleared. The active run uses a snapshot of the selected dataset; editing the main input does not change it.
+- Practice observations are saved locally when storage is available; sample count, mean and best time are shown per directed leg, dataset fingerprint and measurement type. Export raw samples as CSV. These observations do not automatically replace baseline costs or constitute a complete timing matrix.
+- The route strip is a schematic sequence, not a geographic map. Active run progress itself is session-only.
+
+Validation: six historical route-prefix cases, three small weighted replan/avoidance/infeasibility cases, and one aggregation case passed; JavaScript syntax checked. Real-browser UI, current game compatibility, actual in-game timings and user testing remain unverified.
+
 ## v0.4: zero-input route planner
 
 Open the [web app](https://fimalein.github.io/travelling-plumber-optimization/) and generate a route immediately. The built-in dataset has 30 courses and 202 directed connections, sourced from [cypress-city/routes-bot](https://github.com/cypress-city/routes-bot/blob/main/modules/routes.py) (source blob `7a483b815ffe85e2d4b7fff654170949bec26f4c`; repository [CC0 1.0 license](https://github.com/cypress-city/routes-bot/blob/main/LICENSE)). It represents the historical base-course graph, not validated coverage of current game variants. No third-party timing matrix is bundled.
