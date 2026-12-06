@@ -2,6 +2,18 @@
 
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
+## v0.4: zero-input route planner
+
+Open the [web app](https://fimalein.github.io/travelling-plumber-optimization/) and generate a route immediately. The built-in dataset has 30 courses and 202 directed connections, sourced from [cypress-city/routes-bot](https://github.com/cypress-city/routes-bot/blob/main/modules/routes.py) (source blob `7a483b815ffe85e2d4b7fff654170949bec26f4c`; repository [CC0 1.0 license](https://github.com/cypress-city/routes-bot/blob/main/LICENSE)). It represents the historical base-course graph, not validated coverage of current game variants. No third-party timing matrix is bundled.
+
+- The default **30-course route planner** returns feasible, unranked paths using bounded depth-first search. The historical [CW S route](https://www.reddit.com/r/MarioKartWorld/comments/1m0ks5n/) is included first when compatible. No estimated completion time is shown.
+- Import a complete custom timing CSV to use the existing assignment-relaxation optimizer. The historical preset can export a blank timing template; blank times must be filled before importing it. Initial race costs remain optional but should be supplied for a meaningful total.
+- Course names display in Japanese or English without changing CSV keys; names are based on the [Japanese course list](https://mariokart.mtwildwood.net/ja/courses/) and [Nintendo's world introduction](https://www.nintendo.com/jp/games/switch2/aaaaa/world/index.html). Unknown custom course names stay unchanged.
+- Each candidate has a mobile-friendly progress checklist and next-course display. It is a sequential list, not a geographic game map.
+- The topology planner has a 1.5-second/250,000-node search cap. A cutoff without a route is not a proof of infeasibility.
+
+Verification: 30 distinct courses, 202 distinct connections, and all three generated default candidates checked for permitted transitions, unique visits and Rainbow Road finish. JavaScript syntax checked; real-browser UI and current game validation remain pending.
+
 ## v0.3: language selection
 
 Choose English or 日本語 at the top of the app. The first visit uses the browser language, and subsequent visits restore the selected language from local storage. Controls, results, editor headings, and application messages are localized without resetting the timing dataset or search settings. Imported course names and CSV column identifiers remain unchanged. Browser-native dialogs and unexpected browser errors may use the system language.
