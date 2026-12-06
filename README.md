@@ -2,6 +2,10 @@
 
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
+## v0.3: language selection
+
+Choose English or 日本語 at the top of the app. The first visit uses the browser language, and subsequent visits restore the selected language from local storage. Controls, results, editor headings, and application messages are localized without resetting the timing dataset or search settings. Imported course names and CSV column identifiers remain unchanged. Browser-native dialogs and unexpected browser errors may use the system language.
+
 ## v0.2: easier timing input
 
 - Paste a spreadsheet matrix directly (tab-separated or simple comma-separated); include course names on the first row and column. Select row/column direction and seconds or 60-fps tick conversion explicitly. Empty cells and dashes are forbidden transitions; use an `@START` row for initial costs if applicable.
