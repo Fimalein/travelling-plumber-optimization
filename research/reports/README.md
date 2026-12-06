@@ -4,6 +4,7 @@
 
 - [第1–18報：統合報告の概要・成果索引](integrated-v1-18.md)
 - [第19報：不完全な辺費用情報の下での最小計測証明](vol19.md) — [コード](vol19/certificate.py)・[検算](vol19/test_certificate.py)・[集計](vol19/results.jsonl)
+- [第20報：適応的問い合わせ戦略の比較](vol20.md) — [コード・検算・完了条件](vol20/)
 - [ゲームデータ監査](../game-data-audit-2026-12-06.md)
 - [タイムデータ源調査](../timing-source-inventory-2026-12-06.md)
 
