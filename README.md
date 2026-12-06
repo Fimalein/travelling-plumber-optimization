@@ -1,5 +1,12 @@
 # Travelling Plumber Optimization | 旅する配管工の数理最適化
 
+## Research reports / 研究報告
+
+[研究報告一覧（第1–19報）](research/reports/README.md) · [第1–18報の統合概要](research/reports/integrated-v1-18.md) · [第19報：最小計測証明](research/reports/vol19.md)
+
+The primary aim is mathematical optimization research and reproducible records; the web app is an optional demonstration. No proactive community outreach is required. Historical reports and simulated experiments do not claim current-patch speedrun records.
+
+
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
 ## Game data audit (2026-12-06)

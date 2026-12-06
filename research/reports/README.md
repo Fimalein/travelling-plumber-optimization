@@ -1,0 +1,12 @@
+# 研究報告 / Research reports
+
+マリオカート ワールドの「旅する配管工」を題材とした独立の数理最適化研究。ゲームの現行最速記録を保証するものではない。研究成果の記録と再現性を主目的とし、アプリはデモとして位置づける。
+
+- [第1–18報：統合報告の概要・成果索引](integrated-v1-18.md)
+- [第19報：不完全な辺費用情報の下での最小計測証明](vol19.md) — [コード](vol19/certificate.py)・[検算](vol19/test_certificate.py)・[集計](vol19/results.jsonl)
+- [ゲームデータ監査](../game-data-audit-2026-12-06.md)
+- [タイムデータ源調査](../timing-source-inventory-2026-12-06.md)
+
+第1–18報の統合版原本は23ページのPDF (v2.2) と個別報告・再現資料のアーカイブに保存済み。ここに置いた統合報告概要は原本の代替物ではない。PDF原本および旧18報のソース一式はGitHubに未転送。第三者の原始タイム表・大量の派生データは再配布しない。公開用アーカイブは原データを除外した版を別途用意している。
+
+New reports can be read directly on GitHub. Historical experiments used a July 2025 model. New Vol. 19 uses simulated uncertain costs around the same historical baseline, not current-patch measurements.

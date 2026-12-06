@@ -1,0 +1,4 @@
+{"vertices": 31, "edges": 232}
+{"delta_ms": 1000, "seed": 20261206, "uncertain": 231, "adaptive_queries": 45, "regret_ms": 0, "hindsight": {"lower": 30, "upper": 30, "status": "optimal", "cuts": 3, "seconds": 0.143}}
+{"delta_ms": 5000, "seed": 20261206, "uncertain": 231, "adaptive_queries": 78, "regret_ms": 0, "hindsight": {"lower": 54, "upper": 54, "status": "optimal", "cuts": 22, "seconds": 4.046}}
+{"delta_ms": 15000, "seed": 20261206, "uncertain": 231, "adaptive_queries": 114, "regret_ms": 0, "hindsight": {"lower": 74, "upper": 114, "status": "limit", "cuts": 17, "seconds": 5.059}}
