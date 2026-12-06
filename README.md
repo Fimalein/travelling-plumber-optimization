@@ -2,6 +2,30 @@
 
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
+## Browser optimizer (MVP v0.1)
+
+The [single-file app](docs/index.html) runs a best-first assignment-relaxation search in a Web Worker. It accepts a user's directed transition CSV, selects start and finish, ranks up to five routes, and optionally minimizes mean plus a delay allowance. The provided demonstration is entirely synthetic; current Mario Kart World data is **not included or validated**.
+
+To use offline, download [docs/index.html](https://raw.githubusercontent.com/Fimalein/travelling-plumber-optimization/main/docs/index.html) and open it in a modern browser. The app sends no timing data to a server.
+
+### Input format
+
+```csv
+from,to,seconds,spread
+@START,A,20,2
+A,B,70,12
+B,C,55,4
+C,Finish,80,3
+```
+
+List all permitted transitions, omit forbidden transitions, and use one row per directed edge. Course names must not contain commas or quotation marks. `spread` is an optional nonnegative delay allowance in seconds (not a calibrated standard deviation). Initial race costs are zero if no `@START` rows exist; if any exist, only listed initial edges are allowed. Set the finish explicitly. Every listed course is visited once. The optimizer rounds edge weights to milliseconds and supports 2–60 courses, subject to search limits. Stability objectives minimize the sum of mean plus 1× or 2× allowance, not actual record probability. Returned ranks are optimal in the rounded additive model; a search limit without a route does not prove infeasibility.
+
+Solver validation: top-five objective values matched brute-force enumeration on 100 seeded random directed graphs (3–7 courses), with varying fixed starts, initial costs and allowance factors. Browser UI and real-game benchmark testing remain pending.
+
+### GitHub Pages
+
+In repository Settings → Pages, choose Deploy from a branch, main, /docs, Save. The expected address is https://fimalein.github.io/travelling-plumber-optimization/ (not verified live yet).
+
 ## Results of the historical model
 
 - Optimal modeled time: 69 min 09.265 s, reproducing the previously known community route.
