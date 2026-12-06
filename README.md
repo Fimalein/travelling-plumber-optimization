@@ -2,6 +2,15 @@
 
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
+## v0.7: clearer navigation, route sharing and LiveSplit
+
+- Plan, Run, Practice and Data tabs separate the workflow. The first candidate opens its course order; other candidates can be expanded. The display is a schematic ordered list, not a geographic map.
+- Share a validated historical 30-course route with a compact versioned URL fragment. The receiving browser checks the course set and every directed connection. The shared route is displayed as a feasible candidate without a time estimate. Personal timing data, practice history and saved profile are not included or overwritten. Custom routes outside the historical graph cannot be shared by this mechanism.
+- Export a blank LiveSplit 1.7.0 XML (.lss) template with numbered course segments, for manual splitting. No fictional personal best, best-segment times or attempts are supplied. The structure follows the [LiveSplit XMLRunSaver](https://github.com/LiveSplit/LiveSplit/blob/master/src/LiveSplit.Core/Model/RunSavers/XMLRunSaver.cs); importing into LiveSplit itself has not yet been tested.
+- Start run switches to the Run tab; active run state is preserved while navigating between tabs.
+
+Validation: nine share-code and XML-template checks passed (round-trip, malformed and invalid path rejection, 30 segments, no invented times, XML escaping); JavaScript syntax checked. Actual-browser and LiveSplit import verification remain pending.
+
 ## v0.6: personal route and practice coach
 
 - The coach displays coverage of the selected dataset, measurement type and minimum samples per leg (default 3; 1 for exploratory use, or 5).
