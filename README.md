@@ -2,7 +2,16 @@
 
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
-## Browser optimizer (MVP v0.1)
+## v0.2: easier timing input
+
+- Paste a spreadsheet matrix directly (tab-separated or simple comma-separated); include course names on the first row and column. Select row/column direction and seconds or 60-fps tick conversion explicitly. Empty cells and dashes are forbidden transitions; use an `@START` row for initial costs if applicable.
+- Edit individual transition times and delay allowances in a searchable table; apply edits before optimizing.
+- Save an applied dataset and search settings to this browser, restore them automatically on the next visit, or delete the saved profile. No server receives your personal timing data.
+- Link to the original historical community timing sheet rather than redistributing it. The source's current availability, reuse permission and game-version compatibility are unconfirmed. The default demonstration remains synthetic.
+
+Matrix conversion was checked with five small cases (unit conversion, direction and invalid inputs). Full browser integration and live deployment verification remain pending.
+
+## Browser optimizer
 
 The [single-file app](docs/index.html) runs a best-first assignment-relaxation search in a Web Worker. It accepts a user's directed transition CSV, selects start and finish, ranks up to five routes, and optionally minimizes mean plus a delay allowance. The provided demonstration is entirely synthetic; current Mario Kart World data is **not included or validated**.
 
