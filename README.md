@@ -2,6 +2,17 @@
 
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
+## v0.6: personal route and practice coach
+
+- The coach displays coverage of the selected dataset, measurement type and minimum samples per leg (default 3; 1 for exploratory use, or 5).
+- With the historical connection preset, only adequately measured directed legs and initial races are admitted to the timing model. Unmeasured legs are not imputed. A full route may not exist in this restricted graph. Optimality applies only to the selected measured subgraph, not to every game route.
+- With a custom timing matrix, eligible sample means replace baseline costs; other costs and any existing free-start convention remain unchanged. Personal optimization minimizes the total mean, not the record probability. Results identify measured, baseline and free-start legs separately; the original dataset is not changed.
+- Start a personalized route directly from its result; the active run retains the computed timing snapshot and records observations under the original dataset identifier. Manual and stopwatch samples remain separate.
+- For the active route or first candidate, practice priorities rank sufficiently sampled legs (at least two observations and the selected threshold) by observed mean minus personal best. The sample standard deviation and count are displayed. This is a descriptive consistency indicator, not a causal or guaranteed time saving.
+- Raw practice records stay on the device; no fabricated default timing data is introduced.
+
+Validation: seven algorithm/data-handling fixtures, including a synthetic 30-course complete route, and a lightweight simulated DOM initialization, route rendering, coverage and personal optimization check passed. JavaScript syntax checked. Actual-browser interaction, current game data and real runner observations remain unverified.
+
 ## v0.5: run assist and practice history
 
 - Start an active run from any generated route. Mark courses completed, optionally enter each actual leg time or use a manually started stopwatch. Stopwatch samples include wall-clock delays, menus and pauses; no game telemetry is collected.
