@@ -2,7 +2,7 @@
 
 ## Research reports / 研究報告
 
-[研究報告一覧（第1–20報）](research/reports/README.md) · [第1–18報の統合概要](research/reports/integrated-v1-18.md) · [第19報：最小計測証明](research/reports/vol19.md) · [第20報：問い合わせ戦略比較](research/reports/vol20.md)
+[研究報告一覧（第1–21報）](research/reports/README.md) · [第1–18報の統合概要](research/reports/integrated-v1-18.md) · [第19報：最小計測証明](research/reports/vol19.md) · [第20報：問い合わせ戦略比較](research/reports/vol20.md) · [第21報：競合再利用](research/reports/vol21.md)
 
 The primary aim is mathematical optimization research and reproducible records; the web app is an optional demonstration. No proactive community outreach is required. Historical reports and simulated experiments do not claim current-patch speedrun records.
 
