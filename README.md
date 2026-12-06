@@ -2,6 +2,14 @@
 
 An independent, unofficial case study of combinatorial optimization inspired by Mario Kart World speedrunning. The historical July 2025 model uses 30 courses and 202 directed transitions. This is not a current-patch route recommendation or a claim to a world record.
 
+## v0.7.1: quality audit
+
+Fixed data-tab feedback and added a direct calculate button; saved timed profiles now trigger optimization on restoration. Invalid share-link warnings survive asynchronous results. Stale worker messages are ignored, file-read errors are handled, and sub-millisecond observations are rejected. Added visible keyboard focus and narrow-screen layout rules.
+
+25 checks passed in a lightweight simulated DOM with the actual planner/solver worker code: initialization, 30-course data, language switch, tab navigation, invalid/valid CSV, timed solve, profile persistence and restore, valid/invalid share links, stale worker handling, active run, practice recording and residual replan. JavaScript syntax also passed. This simulation is not a real-browser or visual test. LiveSplit import, actual mobile layout, current-game route verification and runner feedback remain pending.
+
+Nintendo's [update history](https://support.nintendo.com/jp/switch2/software_support/aaaaa/index.html) lists 1.9.1 as of 2026-12-06; the historical 30-course graph does not claim complete current-version support.
+
 ## v0.7: clearer navigation, route sharing and LiveSplit
 
 - Plan, Run, Practice and Data tabs separate the workflow. The first candidate opens its course order; other candidates can be expanded. The display is a schematic ordered list, not a geographic map.
