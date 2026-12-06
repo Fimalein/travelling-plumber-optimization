@@ -52,7 +52,7 @@ $("stop").onclick=()=>{stop();msg("Cancelled / 中止");};
 $("run").onclick=()=>{if(!data||gridDirty||applied!==$("csv").value)return;const start=Number($("start").value),end=Number($("end").value),lambda=Number($("lambda").value),k=Number($("k").value);if(start===end){msg("Start and finish must differ / 開始と終了は別地点");return;}stop();clearResults();try{const blob=new Blob(["self.onmessage=e=>{try{self.postMessage(("+solverSource+")(e.data))}catch(x){self.postMessage({error:x.message})}}"],{type:"text/javascript"});const url=URL.createObjectURL(blob);worker=new Worker(url);URL.revokeObjectURL(url);$("run").disabled=true;$("stop").disabled=false;msg("Searching… / 探索中");worker.onmessage=e=>{stop();if(e.data.error)msg(e.data.error);else render(e.data);};worker.onerror=e=>{stop();msg("Worker error / 実行エラー: "+e.message);};worker.postMessage({...data,start,end,lambda,k,ms:8000});}catch(e){stop();msg(e.message);}};
 
 function convertMatrix(raw,divisor=1,transpose=false){
- const lines=raw.replace(/^\uFEFF/,"").trimEnd().split(/\r?\n/).filter(l=>l.trim()!=="");
+ const lines=raw.replace(/^\uFEFF/,"").split(/\r?\n/).filter(l=>l.trim()!=="");
  if(lines.length<3)throw Error("Copy the matrix including row and column names / 行・列見出しを含めてコピー");
  const delim=lines[0].includes("\t")?"\t":",";
  const cells=lines.map(l=>l.split(delim).map(v=>v.trim()));
