@@ -2,7 +2,7 @@
 
 ## Research reports / 研究報告
 
-[研究報告一覧（第1–25報）](research/reports/README.md) · [第1–18報の統合概要](research/reports/integrated-v1-18.md) · [第19報：最小計測証明](research/reports/vol19.md) · [第20報：問い合わせ戦略比較](research/reports/vol20.md) · [第21報：競合再利用](research/reports/vol21.md) · [第22報：計測費用最適化](research/reports/vol22.md) · [第23報：最適適応方策](research/reports/vol23.md) · [第24報：状態縮約](research/reports/vol24.md) · [第25報：先読み方策](research/reports/vol25.md)
+[研究報告一覧（第1–26報）](research/reports/README.md) · [第1–18報の統合概要](research/reports/integrated-v1-18.md) · [第19報：最小計測証明](research/reports/vol19.md) · [第20報：問い合わせ戦略比較](research/reports/vol20.md) · [第21報：競合再利用](research/reports/vol21.md) · [第22報：計測費用最適化](research/reports/vol22.md) · [第23報：最適適応方策](research/reports/vol23.md) · [第24報：状態縮約](research/reports/vol24.md) · [第25報：先読み方策](research/reports/vol25.md) · [第26報：Anytime探索](research/reports/vol26.md)
 
 The primary aim is mathematical optimization research and reproducible records; the web app is an optional demonstration. No proactive community outreach is required. Historical reports and simulated experiments do not claim current-patch speedrun records.
 
