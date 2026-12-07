@@ -1,0 +1,4899 @@
+{
+  "summary": {
+    "all": [
+      {
+        "d": 0,
+        "n": 48,
+        "optimalMean": 11.21115306019783,
+        "mean": 12.348676264286041,
+        "upper": 12.348676264286041,
+        "lower": 1.1458333333333333,
+        "optimalHits": 12,
+        "regretStates": 26882,
+        "upperEntries": 3074,
+        "lowerEntries": 45,
+        "rootRegretStates": 26882,
+        "pruned": 0,
+        "elapsedMs": 139
+      },
+      {
+        "d": 1,
+        "n": 48,
+        "optimalMean": 11.21115306019783,
+        "mean": 11.419853548208872,
+        "upper": 11.805561184883118,
+        "lower": 2.3333333333333335,
+        "optimalHits": 23,
+        "regretStates": 296512,
+        "upperEntries": 52183,
+        "lowerEntries": 15549,
+        "rootRegretStates": 161915,
+        "pruned": 2549,
+        "elapsedMs": 1716
+      },
+      {
+        "d": 2,
+        "n": 48,
+        "optimalMean": 11.21115306019783,
+        "mean": 11.265882164239883,
+        "upper": 11.497573753197988,
+        "lower": 3.7565104166666665,
+        "optimalHits": 30,
+        "regretStates": 759357,
+        "upperEntries": 180025,
+        "lowerEntries": 88662,
+        "rootRegretStates": 495476,
+        "pruned": 12970,
+        "elapsedMs": 4659
+      },
+      {
+        "d": 3,
+        "n": 48,
+        "optimalMean": 11.21115306019783,
+        "mean": 11.225125938653946,
+        "upper": 11.407240082820257,
+        "lower": 5.611328125,
+        "optimalHits": 35,
+        "regretStates": 1397579,
+        "upperEntries": 433738,
+        "lowerEntries": 295340,
+        "rootRegretStates": 1073297,
+        "pruned": 47560,
+        "elapsedMs": 10065
+      }
+    ],
+    "byK": [
+      {
+        "k": 6,
+        "stats": [
+          {
+            "d": 0,
+            "n": 20,
+            "optimalMean": 6.7376953125,
+            "mean": 7.0486328125,
+            "upper": 7.0486328125,
+            "lower": 1.15,
+            "optimalHits": 12,
+            "regretStates": 994,
+            "upperEntries": 126,
+            "lowerEntries": 17,
+            "rootRegretStates": 994,
+            "pruned": 0,
+            "elapsedMs": 5
+          },
+          {
+            "d": 1,
+            "n": 20,
+            "optimalMean": 6.7376953125,
+            "mean": 6.7533203125,
+            "upper": 6.9447265625,
+            "lower": 2.2625,
+            "optimalHits": 18,
+            "regretStates": 3462,
+            "upperEntries": 857,
+            "lowerEntries": 635,
+            "rootRegretStates": 3163,
+            "pruned": 140,
+            "elapsedMs": 21
+          },
+          {
+            "d": 2,
+            "n": 20,
+            "optimalMean": 6.7376953125,
+            "mean": 6.7501953125,
+            "upper": 6.7615234375,
+            "lower": 3.5375,
+            "optimalHits": 18,
+            "regretStates": 5888,
+            "upperEntries": 1845,
+            "lowerEntries": 2539,
+            "rootRegretStates": 5350,
+            "pruned": 539,
+            "elapsedMs": 41
+          },
+          {
+            "d": 3,
+            "n": 20,
+            "optimalMean": 6.7376953125,
+            "mean": 6.7439453125,
+            "upper": 6.7474609375,
+            "lower": 5.2390625,
+            "optimalHits": 19,
+            "regretStates": 7823,
+            "upperEntries": 2042,
+            "lowerEntries": 5338,
+            "rootRegretStates": 6659,
+            "pruned": 1106,
+            "elapsedMs": 53
+          }
+        ]
+      },
+      {
+        "k": 8,
+        "stats": [
+          {
+            "d": 0,
+            "n": 20,
+            "optimalMean": 12.376953125,
+            "mean": 13.597113037109375,
+            "upper": 13.597113037109375,
+            "lower": 1.2,
+            "optimalHits": 0,
+            "regretStates": 5076,
+            "upperEntries": 628,
+            "lowerEntries": 20,
+            "rootRegretStates": 5076,
+            "pruned": 0,
+            "elapsedMs": 26
+          },
+          {
+            "d": 1,
+            "n": 20,
+            "optimalMean": 12.376953125,
+            "mean": 12.600592041015625,
+            "upper": 12.94544677734375,
+            "lower": 2.4375,
+            "optimalHits": 5,
+            "regretStates": 29874,
+            "upperEntries": 6625,
+            "lowerEntries": 2978,
+            "rootRegretStates": 21955,
+            "pruned": 534,
+            "elapsedMs": 171
+          },
+          {
+            "d": 2,
+            "n": 20,
+            "optimalMean": 12.376953125,
+            "mean": 12.400665283203125,
+            "upper": 12.620672607421875,
+            "lower": 3.978125,
+            "optimalHits": 12,
+            "regretStates": 60032,
+            "upperEntries": 19390,
+            "lowerEntries": 14699,
+            "rootRegretStates": 50322,
+            "pruned": 2481,
+            "elapsedMs": 372
+          },
+          {
+            "d": 3,
+            "n": 20,
+            "optimalMean": 12.376953125,
+            "mean": 12.390191650390625,
+            "upper": 12.518463134765625,
+            "lower": 5.9421875,
+            "optimalHits": 14,
+            "regretStates": 85726,
+            "upperEntries": 35811,
+            "lowerEntries": 40668,
+            "rootRegretStates": 77917,
+            "pruned": 8378,
+            "elapsedMs": 593
+          }
+        ]
+      },
+      {
+        "k": 12,
+        "stats": [
+          {
+            "d": 0,
+            "n": 8,
+            "optimalMean": 19.48029726743698,
+            "mean": 22.47769296169281,
+            "upper": 22.47769296169281,
+            "lower": 1,
+            "optimalHits": 0,
+            "regretStates": 20812,
+            "upperEntries": 2320,
+            "lowerEntries": 8,
+            "rootRegretStates": 20812,
+            "pruned": 0,
+            "elapsedMs": 108
+          },
+          {
+            "d": 1,
+            "n": 8,
+            "optimalMean": 19.48029726743698,
+            "mean": 20.134340405464172,
+            "upper": 21.10793375968933,
+            "lower": 2.25,
+            "optimalHits": 0,
+            "regretStates": 263176,
+            "upperEntries": 44701,
+            "lowerEntries": 11936,
+            "rootRegretStates": 136797,
+            "pruned": 1875,
+            "elapsedMs": 1524
+          },
+          {
+            "d": 2,
+            "n": 8,
+            "optimalMean": 19.48029726743698,
+            "mean": 19.718141496181488,
+            "upper": 20.52995240688324,
+            "lower": 3.75,
+            "optimalHits": 0,
+            "regretStates": 693437,
+            "upperEntries": 158790,
+            "lowerEntries": 71424,
+            "rootRegretStates": 439804,
+            "pruned": 9950,
+            "elapsedMs": 4246
+          },
+          {
+            "d": 3,
+            "n": 8,
+            "optimalMean": 19.48029726743698,
+            "mean": 19.515413224697113,
+            "upper": 20.278630316257477,
+            "lower": 5.71484375,
+            "optimalHits": 2,
+            "regretStates": 1304030,
+            "upperEntries": 395885,
+            "lowerEntries": 249334,
+            "rootRegretStates": 988721,
+            "pruned": 38076,
+            "elapsedMs": 9419
+          }
+        ]
+      }
+    ],
+    "nonmonotone": [
+      [
+        "vol23",
+        9
+      ],
+      [
+        "vol23",
+        30
+      ],
+      [
+        "vol23",
+        34
+      ],
+      [
+        "vol23",
+        35
+      ],
+      [
+        "vol23",
+        38
+      ]
+    ],
+    "sources": [
+      "6b69722f6db7ecb5b9ddcfa5e3eeef6223858c43",
+      "053df777a378f4a3de87750fbe282aaef381a146"
+    ]
+  },
+  "rows": [
+    {
+      "group": "vol23",
+      "case": 0,
+      "k": 6,
+      "reference": 13.27734375,
+      "out": [
+        {
+          "d": 0,
+          "value": 14.44921875,
+          "upper": 14.44921875,
+          "lower": 3,
+          "rootStats": {
+            "regret": 87,
+            "greedy": 13,
+            "upper": 13,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 87,
+          "greedyStates": 13,
+          "upperEntries": 13,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 13,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 13.27734375,
+          "upper": 13.27734375,
+          "lower": 6,
+          "rootStats": {
+            "regret": 273,
+            "greedy": 66,
+            "upper": 66,
+            "lower": 13,
+            "actions": 5,
+            "pruned": 0
+          },
+          "regretStates": 274,
+          "greedyStates": 67,
+          "upperEntries": 73,
+          "lowerEntries": 43,
+          "evaluatedAlternatives": 6,
+          "prunedAlternatives": 16,
+          "policyStates": 7,
+          "elapsedMs": 2
+        },
+        {
+          "d": 2,
+          "value": 13.27734375,
+          "upper": 13.27734375,
+          "lower": 8.4375,
+          "rootStats": {
+            "regret": 418,
+            "greedy": 115,
+            "upper": 115,
+            "lower": 70,
+            "actions": 22,
+            "pruned": 15
+          },
+          "regretStates": 451,
+          "greedyStates": 116,
+          "upperEntries": 126,
+          "lowerEntries": 178,
+          "evaluatedAlternatives": 23,
+          "prunedAlternatives": 40,
+          "policyStates": 7,
+          "elapsedMs": 3
+        },
+        {
+          "d": 3,
+          "value": 13.27734375,
+          "upper": 13.27734375,
+          "lower": 12.890625,
+          "rootStats": {
+            "regret": 367,
+            "greedy": 70,
+            "upper": 70,
+            "lower": 201,
+            "actions": 19,
+            "pruned": 32
+          },
+          "regretStates": 510,
+          "greedyStates": 71,
+          "upperEntries": 83,
+          "lowerEntries": 396,
+          "evaluatedAlternatives": 20,
+          "prunedAlternatives": 60,
+          "policyStates": 7,
+          "elapsedMs": 3
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 1,
+      "k": 6,
+      "reference": 10.1640625,
+      "out": [
+        {
+          "d": 0,
+          "value": 12.4140625,
+          "upper": 12.4140625,
+          "lower": 1,
+          "rootStats": {
+            "regret": 59,
+            "greedy": 7,
+            "upper": 7,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 59,
+          "greedyStates": 7,
+          "upperEntries": 7,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 7,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 10.1640625,
+          "upper": 12.4140625,
+          "lower": 4,
+          "rootStats": {
+            "regret": 219,
+            "greedy": 47,
+            "upper": 47,
+            "lower": 12,
+            "actions": 5,
+            "pruned": 0
+          },
+          "regretStates": 237,
+          "greedyStates": 53,
+          "upperEntries": 59,
+          "lowerEntries": 43,
+          "evaluatedAlternatives": 13,
+          "prunedAlternatives": 9,
+          "policyStates": 7,
+          "elapsedMs": 2
+        },
+        {
+          "d": 2,
+          "value": 10.1640625,
+          "upper": 10.1640625,
+          "lower": 5.875,
+          "rootStats": {
+            "regret": 326,
+            "greedy": 75,
+            "upper": 75,
+            "lower": 60,
+            "actions": 17,
+            "pruned": 12
+          },
+          "regretStates": 375,
+          "greedyStates": 94,
+          "upperEntries": 115,
+          "lowerEntries": 170,
+          "evaluatedAlternatives": 49,
+          "prunedAlternatives": 33,
+          "policyStates": 7,
+          "elapsedMs": 2
+        },
+        {
+          "d": 3,
+          "value": 10.1640625,
+          "upper": 10.1640625,
+          "lower": 8.875,
+          "rootStats": {
+            "regret": 393,
+            "greedy": 70,
+            "upper": 70,
+            "lower": 162,
+            "actions": 26,
+            "pruned": 25
+          },
+          "regretStates": 482,
+          "greedyStates": 78,
+          "upperEntries": 99,
+          "lowerEntries": 353,
+          "evaluatedAlternatives": 46,
+          "prunedAlternatives": 53,
+          "policyStates": 7,
+          "elapsedMs": 3
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 2,
+      "k": 6,
+      "reference": 4.875,
+      "out": [
+        {
+          "d": 0,
+          "value": 4.875,
+          "upper": 4.875,
+          "lower": 3,
+          "rootStats": {
+            "regret": 31,
+            "greedy": 3,
+            "upper": 3,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 31,
+          "greedyStates": 3,
+          "upperEntries": 3,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 3,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 4.875,
+          "upper": 4.875,
+          "lower": 3.75,
+          "rootStats": {
+            "regret": 40,
+            "greedy": 4,
+            "upper": 4,
+            "lower": 9,
+            "actions": 1,
+            "pruned": 4
+          },
+          "regretStates": 66,
+          "greedyStates": 8,
+          "upperEntries": 10,
+          "lowerEntries": 19,
+          "evaluatedAlternatives": 2,
+          "prunedAlternatives": 10,
+          "policyStates": 3,
+          "elapsedMs": 1
+        },
+        {
+          "d": 2,
+          "value": 4.875,
+          "upper": 4.875,
+          "lower": 4.125,
+          "rootStats": {
+            "regret": 101,
+            "greedy": 7,
+            "upper": 7,
+            "lower": 35,
+            "actions": 1,
+            "pruned": 8
+          },
+          "regretStates": 124,
+          "greedyStates": 7,
+          "upperEntries": 10,
+          "lowerEntries": 66,
+          "evaluatedAlternatives": 1,
+          "prunedAlternatives": 18,
+          "policyStates": 3,
+          "elapsedMs": 1
+        },
+        {
+          "d": 3,
+          "value": 4.875,
+          "upper": 4.875,
+          "lower": 4.875,
+          "rootStats": {
+            "regret": 187,
+            "greedy": 3,
+            "upper": 3,
+            "lower": 76,
+            "actions": 0,
+            "pruned": 12
+          },
+          "regretStates": 265,
+          "greedyStates": 3,
+          "upperEntries": 6,
+          "lowerEntries": 123,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 22,
+          "policyStates": 3,
+          "elapsedMs": 1
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 3,
+      "k": 6,
+      "reference": 12.8515625,
+      "out": [
+        {
+          "d": 0,
+          "value": 13.4609375,
+          "upper": 13.4609375,
+          "lower": 1,
+          "rootStats": {
+            "regret": 97,
+            "greedy": 13,
+            "upper": 13,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 97,
+          "greedyStates": 13,
+          "upperEntries": 13,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 13,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 13.0390625,
+          "upper": 13.4609375,
+          "lower": 2,
+          "rootStats": {
+            "regret": 320,
+            "greedy": 72,
+            "upper": 72,
+            "lower": 13,
+            "actions": 5,
+            "pruned": 0
+          },
+          "regretStates": 351,
+          "greedyStates": 89,
+          "upperEntries": 100,
+          "lowerEntries": 60,
+          "evaluatedAlternatives": 22,
+          "prunedAlternatives": 11,
+          "policyStates": 12,
+          "elapsedMs": 2
+        },
+        {
+          "d": 2,
+          "value": 12.8515625,
+          "upper": 12.8515625,
+          "lower": 5,
+          "rootStats": {
+            "regret": 512,
+            "greedy": 170,
+            "upper": 170,
+            "lower": 71,
+            "actions": 45,
+            "pruned": 8
+          },
+          "regretStates": 516,
+          "greedyStates": 174,
+          "upperEntries": 208,
+          "lowerEntries": 210,
+          "evaluatedAlternatives": 86,
+          "prunedAlternatives": 53,
+          "policyStates": 11,
+          "elapsedMs": 5
+        },
+        {
+          "d": 3,
+          "value": 12.8515625,
+          "upper": 12.8515625,
+          "lower": 7.53125,
+          "rootStats": {
+            "regret": 616,
+            "greedy": 235,
+            "upper": 235,
+            "lower": 206,
+            "actions": 119,
+            "pruned": 64
+          },
+          "regretStates": 626,
+          "greedyStates": 238,
+          "upperEntries": 281,
+          "lowerEntries": 443,
+          "evaluatedAlternatives": 151,
+          "prunedAlternatives": 126,
+          "policyStates": 11,
+          "elapsedMs": 5
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 4,
+      "k": 6,
+      "reference": 0,
+      "out": [
+        {
+          "d": 0,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        },
+        {
+          "d": 2,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        },
+        {
+          "d": 3,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 5,
+      "k": 6,
+      "reference": 9.26171875,
+      "out": [
+        {
+          "d": 0,
+          "value": 9.29296875,
+          "upper": 9.29296875,
+          "lower": 1,
+          "rootStats": {
+            "regret": 83,
+            "greedy": 11,
+            "upper": 11,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 83,
+          "greedyStates": 11,
+          "upperEntries": 11,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 11,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 9.26171875,
+          "upper": 9.26171875,
+          "lower": 2,
+          "rootStats": {
+            "regret": 274,
+            "greedy": 53,
+            "upper": 53,
+            "lower": 13,
+            "actions": 4,
+            "pruned": 1
+          },
+          "regretStates": 330,
+          "greedyStates": 71,
+          "upperEntries": 81,
+          "lowerEntries": 51,
+          "evaluatedAlternatives": 20,
+          "prunedAlternatives": 10,
+          "policyStates": 11,
+          "elapsedMs": 2
+        },
+        {
+          "d": 2,
+          "value": 9.26171875,
+          "upper": 9.26171875,
+          "lower": 4.875,
+          "rootStats": {
+            "regret": 438,
+            "greedy": 109,
+            "upper": 109,
+            "lower": 64,
+            "actions": 35,
+            "pruned": 10
+          },
+          "regretStates": 487,
+          "greedyStates": 127,
+          "upperEntries": 163,
+          "lowerEntries": 182,
+          "evaluatedAlternatives": 83,
+          "prunedAlternatives": 50,
+          "policyStates": 11,
+          "elapsedMs": 3
+        },
+        {
+          "d": 3,
+          "value": 9.26171875,
+          "upper": 9.26171875,
+          "lower": 6.9375,
+          "rootStats": {
+            "regret": 519,
+            "greedy": 143,
+            "upper": 143,
+            "lower": 164,
+            "actions": 112,
+            "pruned": 41
+          },
+          "regretStates": 554,
+          "greedyStates": 146,
+          "upperEntries": 194,
+          "lowerEntries": 349,
+          "evaluatedAlternatives": 148,
+          "prunedAlternatives": 112,
+          "policyStates": 11,
+          "elapsedMs": 4
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 6,
+      "k": 6,
+      "reference": 4.3125,
+      "out": [
+        {
+          "d": 0,
+          "value": 4.3125,
+          "upper": 4.3125,
+          "lower": 1,
+          "rootStats": {
+            "regret": 31,
+            "greedy": 3,
+            "upper": 3,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 31,
+          "greedyStates": 3,
+          "upperEntries": 3,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 3,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 4.3125,
+          "upper": 4.3125,
+          "lower": 2,
+          "rootStats": {
+            "regret": 150,
+            "greedy": 27,
+            "upper": 27,
+            "lower": 12,
+            "actions": 5,
+            "pruned": 0
+          },
+          "regretStates": 150,
+          "greedyStates": 27,
+          "upperEntries": 29,
+          "lowerEntries": 25,
+          "evaluatedAlternatives": 5,
+          "prunedAlternatives": 7,
+          "policyStates": 3,
+          "elapsedMs": 1
+        },
+        {
+          "d": 2,
+          "value": 4.3125,
+          "upper": 4.3125,
+          "lower": 3.9375,
+          "rootStats": {
+            "regret": 136,
+            "greedy": 18,
+            "upper": 18,
+            "lower": 59,
+            "actions": 5,
+            "pruned": 12
+          },
+          "regretStates": 185,
+          "greedyStates": 18,
+          "upperEntries": 21,
+          "lowerEntries": 108,
+          "evaluatedAlternatives": 5,
+          "prunedAlternatives": 22,
+          "policyStates": 3,
+          "elapsedMs": 1
+        },
+        {
+          "d": 3,
+          "value": 4.3125,
+          "upper": 4.3125,
+          "lower": 4.3125,
+          "rootStats": {
+            "regret": 232,
+            "greedy": 3,
+            "upper": 3,
+            "lower": 157,
+            "actions": 0,
+            "pruned": 12
+          },
+          "regretStates": 338,
+          "greedyStates": 3,
+          "upperEntries": 6,
+          "lowerEntries": 246,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 22,
+          "policyStates": 3,
+          "elapsedMs": 3
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 7,
+      "k": 6,
+      "reference": 0,
+      "out": [
+        {
+          "d": 0,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        },
+        {
+          "d": 2,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        },
+        {
+          "d": 3,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 8,
+      "k": 6,
+      "reference": 7.078125,
+      "out": [
+        {
+          "d": 0,
+          "value": 7.078125,
+          "upper": 7.078125,
+          "lower": 1,
+          "rootStats": {
+            "regret": 37,
+            "greedy": 4,
+            "upper": 4,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 37,
+          "greedyStates": 4,
+          "upperEntries": 4,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 4,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 7.078125,
+          "upper": 7.078125,
+          "lower": 3.75,
+          "rootStats": {
+            "regret": 116,
+            "greedy": 17,
+            "upper": 17,
+            "lower": 12,
+            "actions": 3,
+            "pruned": 2
+          },
+          "regretStates": 116,
+          "greedyStates": 17,
+          "upperEntries": 20,
+          "lowerEntries": 29,
+          "evaluatedAlternatives": 6,
+          "prunedAlternatives": 8,
+          "policyStates": 4,
+          "elapsedMs": 1
+        },
+        {
+          "d": 2,
+          "value": 7.078125,
+          "upper": 7.078125,
+          "lower": 5.4375,
+          "rootStats": {
+            "regret": 222,
+            "greedy": 40,
+            "upper": 40,
+            "lower": 60,
+            "actions": 15,
+            "pruned": 18
+          },
+          "regretStates": 234,
+          "greedyStates": 40,
+          "upperEntries": 47,
+          "lowerEntries": 121,
+          "evaluatedAlternatives": 19,
+          "prunedAlternatives": 34,
+          "policyStates": 4,
+          "elapsedMs": 2
+        },
+        {
+          "d": 3,
+          "value": 7.078125,
+          "upper": 7.078125,
+          "lower": 5.953125,
+          "rootStats": {
+            "regret": 290,
+            "greedy": 27,
+            "upper": 27,
+            "lower": 163,
+            "actions": 14,
+            "pruned": 38
+          },
+          "regretStates": 369,
+          "greedyStates": 27,
+          "upperEntries": 33,
+          "lowerEntries": 268,
+          "evaluatedAlternatives": 14,
+          "prunedAlternatives": 54,
+          "policyStates": 4,
+          "elapsedMs": 3
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 9,
+      "k": 6,
+      "reference": 11.953125,
+      "out": [
+        {
+          "d": 0,
+          "value": 12.78125,
+          "upper": 12.78125,
+          "lower": 1,
+          "rootStats": {
+            "regret": 107,
+            "greedy": 16,
+            "upper": 16,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 107,
+          "greedyStates": 16,
+          "upperEntries": 16,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 16,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 11.953125,
+          "upper": 12.78125,
+          "lower": 2,
+          "rootStats": {
+            "regret": 326,
+            "greedy": 82,
+            "upper": 82,
+            "lower": 13,
+            "actions": 5,
+            "pruned": 0
+          },
+          "regretStates": 337,
+          "greedyStates": 90,
+          "upperEntries": 100,
+          "lowerEntries": 54,
+          "evaluatedAlternatives": 25,
+          "prunedAlternatives": 5,
+          "policyStates": 11,
+          "elapsedMs": 2
+        },
+        {
+          "d": 2,
+          "value": 12.078125,
+          "upper": 12.21875,
+          "lower": 3,
+          "rootStats": {
+            "regret": 529,
+            "greedy": 184,
+            "upper": 184,
+            "lower": 67,
+            "actions": 49,
+            "pruned": 4
+          },
+          "regretStates": 587,
+          "greedyStates": 226,
+          "upperEntries": 279,
+          "lowerEntries": 238,
+          "evaluatedAlternatives": 129,
+          "prunedAlternatives": 43,
+          "policyStates": 14,
+          "elapsedMs": 4
+        },
+        {
+          "d": 3,
+          "value": 12.078125,
+          "upper": 12.125,
+          "lower": 5.875,
+          "rootStats": {
+            "regret": 629,
+            "greedy": 256,
+            "upper": 256,
+            "lower": 184,
+            "actions": 156,
+            "pruned": 41
+          },
+          "regretStates": 650,
+          "greedyStates": 275,
+          "upperEntries": 360,
+          "lowerEntries": 470,
+          "evaluatedAlternatives": 239,
+          "prunedAlternatives": 115,
+          "policyStates": 14,
+          "elapsedMs": 5
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 10,
+      "k": 6,
+      "reference": 11.25,
+      "out": [
+        {
+          "d": 0,
+          "value": 11.25,
+          "upper": 11.25,
+          "lower": 1,
+          "rootStats": {
+            "regret": 23,
+            "greedy": 2,
+            "upper": 2,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 23,
+          "greedyStates": 2,
+          "upperEntries": 2,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 2,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 11.25,
+          "upper": 11.25,
+          "lower": 2,
+          "rootStats": {
+            "regret": 112,
+            "greedy": 19,
+            "upper": 19,
+            "lower": 11,
+            "actions": 5,
+            "pruned": 0
+          },
+          "regretStates": 112,
+          "greedyStates": 19,
+          "upperEntries": 20,
+          "lowerEntries": 19,
+          "evaluatedAlternatives": 8,
+          "prunedAlternatives": 1,
+          "policyStates": 2,
+          "elapsedMs": 0
+        },
+        {
+          "d": 2,
+          "value": 11.25,
+          "upper": 11.25,
+          "lower": 5,
+          "rootStats": {
+            "regret": 304,
+            "greedy": 75,
+            "upper": 75,
+            "lower": 51,
+            "actions": 43,
+            "pruned": 2
+          },
+          "regretStates": 304,
+          "greedyStates": 75,
+          "upperEntries": 82,
+          "lowerEntries": 83,
+          "evaluatedAlternatives": 58,
+          "prunedAlternatives": 9,
+          "policyStates": 2,
+          "elapsedMs": 2
+        },
+        {
+          "d": 3,
+          "value": 11.25,
+          "upper": 11.25,
+          "lower": 10.25,
+          "rootStats": {
+            "regret": 324,
+            "greedy": 44,
+            "upper": 44,
+            "lower": 131,
+            "actions": 37,
+            "pruned": 30
+          },
+          "regretStates": 348,
+          "greedyStates": 44,
+          "upperEntries": 45,
+          "lowerEntries": 195,
+          "evaluatedAlternatives": 37,
+          "prunedAlternatives": 34,
+          "policyStates": 2,
+          "elapsedMs": 2
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 11,
+      "k": 6,
+      "reference": 4.875,
+      "out": [
+        {
+          "d": 0,
+          "value": 4.875,
+          "upper": 4.875,
+          "lower": 3,
+          "rootStats": {
+            "regret": 31,
+            "greedy": 3,
+            "upper": 3,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 31,
+          "greedyStates": 3,
+          "upperEntries": 3,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 3,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 4.875,
+          "upper": 4.875,
+          "lower": 3.75,
+          "rootStats": {
+            "regret": 40,
+            "greedy": 4,
+            "upper": 4,
+            "lower": 10,
+            "actions": 1,
+            "pruned": 4
+          },
+          "regretStates": 66,
+          "greedyStates": 8,
+          "upperEntries": 10,
+          "lowerEntries": 23,
+          "evaluatedAlternatives": 2,
+          "prunedAlternatives": 10,
+          "policyStates": 3,
+          "elapsedMs": 0
+        },
+        {
+          "d": 2,
+          "value": 4.875,
+          "upper": 4.875,
+          "lower": 4.125,
+          "rootStats": {
+            "regret": 104,
+            "greedy": 7,
+            "upper": 7,
+            "lower": 43,
+            "actions": 1,
+            "pruned": 8
+          },
+          "regretStates": 133,
+          "greedyStates": 7,
+          "upperEntries": 10,
+          "lowerEntries": 92,
+          "evaluatedAlternatives": 1,
+          "prunedAlternatives": 18,
+          "policyStates": 3,
+          "elapsedMs": 1
+        },
+        {
+          "d": 3,
+          "value": 4.875,
+          "upper": 4.875,
+          "lower": 4.875,
+          "rootStats": {
+            "regret": 208,
+            "greedy": 3,
+            "upper": 3,
+            "lower": 105,
+            "actions": 0,
+            "pruned": 12
+          },
+          "regretStates": 314,
+          "greedyStates": 3,
+          "upperEntries": 6,
+          "lowerEntries": 194,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 22,
+          "policyStates": 3,
+          "elapsedMs": 1
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 12,
+      "k": 6,
+      "reference": 11.375,
+      "out": [
+        {
+          "d": 0,
+          "value": 11.625,
+          "upper": 11.625,
+          "lower": 1,
+          "rootStats": {
+            "regret": 61,
+            "greedy": 7,
+            "upper": 7,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 61,
+          "greedyStates": 7,
+          "upperEntries": 7,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 7,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 11.5,
+          "upper": 11.5,
+          "lower": 2,
+          "rootStats": {
+            "regret": 227,
+            "greedy": 46,
+            "upper": 46,
+            "lower": 12,
+            "actions": 5,
+            "pruned": 0
+          },
+          "regretStates": 293,
+          "greedyStates": 67,
+          "upperEntries": 73,
+          "lowerEntries": 44,
+          "evaluatedAlternatives": 21,
+          "prunedAlternatives": 2,
+          "policyStates": 7,
+          "elapsedMs": 1
+        },
+        {
+          "d": 2,
+          "value": 11.5,
+          "upper": 11.5,
+          "lower": 3,
+          "rootStats": {
+            "regret": 444,
+            "greedy": 126,
+            "upper": 126,
+            "lower": 58,
+            "actions": 42,
+            "pruned": 7
+          },
+          "regretStates": 515,
+          "greedyStates": 164,
+          "upperEntries": 195,
+          "lowerEntries": 171,
+          "evaluatedAlternatives": 107,
+          "prunedAlternatives": 24,
+          "policyStates": 7,
+          "elapsedMs": 4
+        },
+        {
+          "d": 3,
+          "value": 11.375,
+          "upper": 11.375,
+          "lower": 5.25,
+          "rootStats": {
+            "regret": 582,
+            "greedy": 200,
+            "upper": 200,
+            "lower": 151,
+            "actions": 129,
+            "pruned": 38
+          },
+          "regretStates": 618,
+          "greedyStates": 216,
+          "upperEntries": 261,
+          "lowerEntries": 322,
+          "evaluatedAlternatives": 214,
+          "prunedAlternatives": 59,
+          "policyStates": 5,
+          "elapsedMs": 5
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 13,
+      "k": 6,
+      "reference": 5.1484375,
+      "out": [
+        {
+          "d": 0,
+          "value": 5.1484375,
+          "upper": 5.1484375,
+          "lower": 1,
+          "rootStats": {
+            "regret": 41,
+            "greedy": 5,
+            "upper": 5,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 41,
+          "greedyStates": 5,
+          "upperEntries": 5,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 5,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 5.1484375,
+          "upper": 5.1484375,
+          "lower": 3.25,
+          "rootStats": {
+            "regret": 130,
+            "greedy": 21,
+            "upper": 21,
+            "lower": 12,
+            "actions": 3,
+            "pruned": 2
+          },
+          "regretStates": 130,
+          "greedyStates": 21,
+          "upperEntries": 25,
+          "lowerEntries": 30,
+          "evaluatedAlternatives": 5,
+          "prunedAlternatives": 10,
+          "policyStates": 5,
+          "elapsedMs": 1
+        },
+        {
+          "d": 2,
+          "value": 5.1484375,
+          "upper": 5.1484375,
+          "lower": 3.8125,
+          "rootStats": {
+            "regret": 138,
+            "greedy": 17,
+            "upper": 17,
+            "lower": 60,
+            "actions": 3,
+            "pruned": 14
+          },
+          "regretStates": 181,
+          "greedyStates": 17,
+          "upperEntries": 24,
+          "lowerEntries": 122,
+          "evaluatedAlternatives": 5,
+          "prunedAlternatives": 28,
+          "policyStates": 5,
+          "elapsedMs": 1
+        },
+        {
+          "d": 3,
+          "value": 5.1484375,
+          "upper": 5.1484375,
+          "lower": 4.375,
+          "rootStats": {
+            "regret": 290,
+            "greedy": 22,
+            "upper": 22,
+            "lower": 165,
+            "actions": 9,
+            "pruned": 23
+          },
+          "regretStates": 364,
+          "greedyStates": 22,
+          "upperEntries": 31,
+          "lowerEntries": 272,
+          "evaluatedAlternatives": 9,
+          "prunedAlternatives": 42,
+          "policyStates": 5,
+          "elapsedMs": 2
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 14,
+      "k": 6,
+      "reference": 2.9140625,
+      "out": [
+        {
+          "d": 0,
+          "value": 2.9140625,
+          "upper": 2.9140625,
+          "lower": 1,
+          "rootStats": {
+            "regret": 67,
+            "greedy": 8,
+            "upper": 8,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 67,
+          "greedyStates": 8,
+          "upperEntries": 8,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 8,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 2.9140625,
+          "upper": 2.9140625,
+          "lower": 2,
+          "rootStats": {
+            "regret": 241,
+            "greedy": 51,
+            "upper": 51,
+            "lower": 13,
+            "actions": 5,
+            "pruned": 0
+          },
+          "regretStates": 241,
+          "greedyStates": 51,
+          "upperEntries": 58,
+          "lowerEntries": 45,
+          "evaluatedAlternatives": 11,
+          "prunedAlternatives": 14,
+          "policyStates": 8,
+          "elapsedMs": 2
+        },
+        {
+          "d": 2,
+          "value": 2.9140625,
+          "upper": 2.9140625,
+          "lower": 2.875,
+          "rootStats": {
+            "regret": 393,
+            "greedy": 106,
+            "upper": 106,
+            "lower": 71,
+            "actions": 22,
+            "pruned": 7
+          },
+          "regretStates": 406,
+          "greedyStates": 106,
+          "upperEntries": 120,
+          "lowerEntries": 192,
+          "evaluatedAlternatives": 25,
+          "prunedAlternatives": 42,
+          "policyStates": 8,
+          "elapsedMs": 2
+        },
+        {
+          "d": 3,
+          "value": 2.9140625,
+          "upper": 2.9140625,
+          "lower": 2.90625,
+          "rootStats": {
+            "regret": 255,
+            "greedy": 13,
+            "upper": 13,
+            "lower": 208,
+            "actions": 3,
+            "pruned": 25
+          },
+          "regretStates": 469,
+          "greedyStates": 13,
+          "upperEntries": 27,
+          "lowerEntries": 425,
+          "evaluatedAlternatives": 3,
+          "prunedAlternatives": 60,
+          "policyStates": 8,
+          "elapsedMs": 3
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 15,
+      "k": 6,
+      "reference": 5.78125,
+      "out": [
+        {
+          "d": 0,
+          "value": 5.78125,
+          "upper": 5.78125,
+          "lower": 1,
+          "rootStats": {
+            "regret": 65,
+            "greedy": 9,
+            "upper": 9,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 65,
+          "greedyStates": 9,
+          "upperEntries": 9,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 9,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 5.78125,
+          "upper": 5.78125,
+          "lower": 1.5,
+          "rootStats": {
+            "regret": 198,
+            "greedy": 40,
+            "upper": 40,
+            "lower": 12,
+            "actions": 4,
+            "pruned": 1
+          },
+          "regretStates": 219,
+          "greedyStates": 51,
+          "upperEntries": 59,
+          "lowerEntries": 45,
+          "evaluatedAlternatives": 15,
+          "prunedAlternatives": 8,
+          "policyStates": 9,
+          "elapsedMs": 1
+        },
+        {
+          "d": 2,
+          "value": 5.78125,
+          "upper": 5.78125,
+          "lower": 2,
+          "rootStats": {
+            "regret": 357,
+            "greedy": 88,
+            "upper": 88,
+            "lower": 57,
+            "actions": 30,
+            "pruned": 11
+          },
+          "regretStates": 383,
+          "greedyStates": 104,
+          "upperEntries": 133,
+          "lowerEntries": 168,
+          "evaluatedAlternatives": 68,
+          "prunedAlternatives": 39,
+          "policyStates": 9,
+          "elapsedMs": 3
+        },
+        {
+          "d": 3,
+          "value": 5.78125,
+          "upper": 5.78125,
+          "lower": 3.4375,
+          "rootStats": {
+            "regret": 478,
+            "greedy": 126,
+            "upper": 126,
+            "lower": 148,
+            "actions": 85,
+            "pruned": 46
+          },
+          "regretStates": 494,
+          "greedyStates": 132,
+          "upperEntries": 178,
+          "lowerEntries": 331,
+          "evaluatedAlternatives": 133,
+          "prunedAlternatives": 96,
+          "policyStates": 9,
+          "elapsedMs": 3
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 16,
+      "k": 6,
+      "reference": 0,
+      "out": [
+        {
+          "d": 0,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        },
+        {
+          "d": 2,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        },
+        {
+          "d": 3,
+          "value": 0,
+          "upper": 0,
+          "lower": 0,
+          "rootStats": {
+            "regret": 1,
+            "greedy": 0,
+            "upper": 0,
+            "lower": 0,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1,
+          "greedyStates": 0,
+          "upperEntries": 0,
+          "lowerEntries": 0,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 0,
+          "elapsedMs": 0
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 17,
+      "k": 6,
+      "reference": 14.06640625,
+      "out": [
+        {
+          "d": 0,
+          "value": 14.37109375,
+          "upper": 14.37109375,
+          "lower": 1,
+          "rootStats": {
+            "regret": 79,
+            "greedy": 11,
+            "upper": 11,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 79,
+          "greedyStates": 11,
+          "upperEntries": 11,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 11,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 14.06640625,
+          "upper": 14.37109375,
+          "lower": 2,
+          "rootStats": {
+            "regret": 257,
+            "greedy": 60,
+            "upper": 60,
+            "lower": 13,
+            "actions": 5,
+            "pruned": 0
+          },
+          "regretStates": 276,
+          "greedyStates": 74,
+          "upperEntries": 82,
+          "lowerEntries": 45,
+          "evaluatedAlternatives": 20,
+          "prunedAlternatives": 3,
+          "policyStates": 9,
+          "elapsedMs": 1
+        },
+        {
+          "d": 2,
+          "value": 14.06640625,
+          "upper": 14.12890625,
+          "lower": 5,
+          "rootStats": {
+            "regret": 497,
+            "greedy": 163,
+            "upper": 163,
+            "lower": 70,
+            "actions": 45,
+            "pruned": 8
+          },
+          "regretStates": 504,
+          "greedyStates": 172,
+          "upperEntries": 198,
+          "lowerEntries": 192,
+          "evaluatedAlternatives": 79,
+          "prunedAlternatives": 36,
+          "policyStates": 9,
+          "elapsedMs": 4
+        },
+        {
+          "d": 3,
+          "value": 14.06640625,
+          "upper": 14.06640625,
+          "lower": 11.4375,
+          "rootStats": {
+            "regret": 635,
+            "greedy": 266,
+            "upper": 266,
+            "lower": 204,
+            "actions": 143,
+            "pruned": 66
+          },
+          "regretStates": 636,
+          "greedyStates": 268,
+          "upperEntries": 298,
+          "lowerEntries": 424,
+          "evaluatedAlternatives": 152,
+          "prunedAlternatives": 117,
+          "policyStates": 9,
+          "elapsedMs": 5
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 18,
+      "k": 6,
+      "reference": 4.3203125,
+      "out": [
+        {
+          "d": 0,
+          "value": 5.09375,
+          "upper": 5.09375,
+          "lower": 1,
+          "rootStats": {
+            "regret": 69,
+            "greedy": 9,
+            "upper": 9,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 69,
+          "greedyStates": 9,
+          "upperEntries": 9,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 9,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 4.3203125,
+          "upper": 4.34375,
+          "lower": 2,
+          "rootStats": {
+            "regret": 214,
+            "greedy": 41,
+            "upper": 41,
+            "lower": 12,
+            "actions": 4,
+            "pruned": 1
+          },
+          "regretStates": 238,
+          "greedyStates": 49,
+          "upperEntries": 55,
+          "lowerEntries": 41,
+          "evaluatedAlternatives": 13,
+          "prunedAlternatives": 7,
+          "policyStates": 7,
+          "elapsedMs": 1
+        },
+        {
+          "d": 2,
+          "value": 4.3203125,
+          "upper": 4.34375,
+          "lower": 3,
+          "rootStats": {
+            "regret": 356,
+            "greedy": 77,
+            "upper": 77,
+            "lower": 59,
+            "actions": 22,
+            "pruned": 11
+          },
+          "regretStates": 388,
+          "greedyStates": 88,
+          "upperEntries": 111,
+          "lowerEntries": 163,
+          "evaluatedAlternatives": 50,
+          "prunedAlternatives": 37,
+          "policyStates": 7,
+          "elapsedMs": 3
+        },
+        {
+          "d": 3,
+          "value": 4.3203125,
+          "upper": 4.34375,
+          "lower": 3.75,
+          "rootStats": {
+            "regret": 427,
+            "greedy": 85,
+            "upper": 85,
+            "lower": 158,
+            "actions": 42,
+            "pruned": 43
+          },
+          "regretStates": 479,
+          "greedyStates": 90,
+          "upperEntries": 131,
+          "lowerEntries": 332,
+          "evaluatedAlternatives": 73,
+          "prunedAlternatives": 99,
+          "policyStates": 7,
+          "elapsedMs": 3
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 19,
+      "k": 6,
+      "reference": 1.25,
+      "out": [
+        {
+          "d": 0,
+          "value": 1.25,
+          "upper": 1.25,
+          "lower": 1,
+          "rootStats": {
+            "regret": 23,
+            "greedy": 2,
+            "upper": 2,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 23,
+          "greedyStates": 2,
+          "upperEntries": 2,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 2,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 1.25,
+          "upper": 1.25,
+          "lower": 1.25,
+          "rootStats": {
+            "regret": 23,
+            "greedy": 2,
+            "upper": 2,
+            "lower": 11,
+            "actions": 0,
+            "pruned": 5
+          },
+          "regretStates": 23,
+          "greedyStates": 2,
+          "upperEntries": 3,
+          "lowerEntries": 19,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 9,
+          "policyStates": 2,
+          "elapsedMs": 1
+        },
+        {
+          "d": 2,
+          "value": 1.25,
+          "upper": 1.25,
+          "lower": 1.25,
+          "rootStats": {
+            "regret": 72,
+            "greedy": 2,
+            "upper": 2,
+            "lower": 51,
+            "actions": 0,
+            "pruned": 9
+          },
+          "regretStates": 112,
+          "greedyStates": 2,
+          "upperEntries": 3,
+          "lowerEntries": 83,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 13,
+          "policyStates": 2,
+          "elapsedMs": 0
+        },
+        {
+          "d": 3,
+          "value": 1.25,
+          "upper": 1.25,
+          "lower": 1.25,
+          "rootStats": {
+            "regret": 224,
+            "greedy": 2,
+            "upper": 2,
+            "lower": 131,
+            "actions": 0,
+            "pruned": 9
+          },
+          "regretStates": 304,
+          "greedyStates": 2,
+          "upperEntries": 3,
+          "lowerEntries": 195,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 13,
+          "policyStates": 2,
+          "elapsedMs": 2
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 20,
+      "k": 8,
+      "reference": 14.7255859375,
+      "out": [
+        {
+          "d": 0,
+          "value": 15.78515625,
+          "upper": 15.78515625,
+          "lower": 1,
+          "rootStats": {
+            "regret": 311,
+            "greedy": 38,
+            "upper": 38,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 311,
+          "greedyStates": 38,
+          "upperEntries": 38,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 38,
+          "elapsedMs": 2
+        },
+        {
+          "d": 1,
+          "value": 15.087890625,
+          "upper": 15.630859375,
+          "lower": 2,
+          "rootStats": {
+            "regret": 1364,
+            "greedy": 245,
+            "upper": 245,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 2082,
+          "greedyStates": 436,
+          "upperEntries": 459,
+          "lowerEntries": 161,
+          "evaluatedAlternatives": 65,
+          "prunedAlternatives": 24,
+          "policyStates": 24,
+          "elapsedMs": 14
+        },
+        {
+          "d": 2,
+          "value": 14.736328125,
+          "upper": 15.009765625,
+          "lower": 3,
+          "rootStats": {
+            "regret": 3056,
+            "greedy": 749,
+            "upper": 749,
+            "lower": 122,
+            "actions": 96,
+            "pruned": 7
+          },
+          "regretStates": 3695,
+          "greedyStates": 1054,
+          "upperEntries": 1145,
+          "lowerEntries": 582,
+          "evaluatedAlternatives": 327,
+          "prunedAlternatives": 96,
+          "policyStates": 17,
+          "elapsedMs": 22
+        },
+        {
+          "d": 3,
+          "value": 14.736328125,
+          "upper": 14.931640625,
+          "lower": 4,
+          "rootStats": {
+            "regret": 4548,
+            "greedy": 1493,
+            "upper": 1493,
+            "lower": 493,
+            "actions": 539,
+            "pruned": 74
+          },
+          "regretStates": 4941,
+          "greedyStates": 1765,
+          "upperEntries": 2069,
+          "lowerEntries": 1618,
+          "evaluatedAlternatives": 1218,
+          "prunedAlternatives": 361,
+          "policyStates": 17,
+          "elapsedMs": 34
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 21,
+      "k": 8,
+      "reference": 11.9122314453125,
+      "out": [
+        {
+          "d": 0,
+          "value": 13.005859375,
+          "upper": 13.005859375,
+          "lower": 1,
+          "rootStats": {
+            "regret": 407,
+            "greedy": 55,
+            "upper": 55,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 407,
+          "greedyStates": 55,
+          "upperEntries": 55,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 55,
+          "elapsedMs": 2
+        },
+        {
+          "d": 1,
+          "value": 12.570556640625,
+          "upper": 12.8411865234375,
+          "lower": 2,
+          "rootStats": {
+            "regret": 1831,
+            "greedy": 344,
+            "upper": 344,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 2579,
+          "greedyStates": 573,
+          "upperEntries": 606,
+          "lowerEntries": 179,
+          "evaluatedAlternatives": 54,
+          "prunedAlternatives": 44,
+          "policyStates": 34,
+          "elapsedMs": 15
+        },
+        {
+          "d": 2,
+          "value": 11.938232421875,
+          "upper": 12.18115234375,
+          "lower": 3,
+          "rootStats": {
+            "regret": 3708,
+            "greedy": 994,
+            "upper": 994,
+            "lower": 128,
+            "actions": 98,
+            "pruned": 5
+          },
+          "regretStates": 4520,
+          "greedyStates": 1448,
+          "upperEntries": 1618,
+          "lowerEntries": 1018,
+          "evaluatedAlternatives": 479,
+          "prunedAlternatives": 173,
+          "policyStates": 38,
+          "elapsedMs": 28
+        },
+        {
+          "d": 3,
+          "value": 11.938232421875,
+          "upper": 11.984130859375,
+          "lower": 4,
+          "rootStats": {
+            "regret": 5155,
+            "greedy": 1903,
+            "upper": 1903,
+            "lower": 552,
+            "actions": 570,
+            "pruned": 68
+          },
+          "regretStates": 5567,
+          "greedyStates": 2356,
+          "upperEntries": 2850,
+          "lowerEntries": 2677,
+          "evaluatedAlternatives": 1604,
+          "prunedAlternatives": 598,
+          "policyStates": 38,
+          "elapsedMs": 41
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 22,
+      "k": 8,
+      "reference": 28.271484375,
+      "out": [
+        {
+          "d": 0,
+          "value": 29.080078125,
+          "upper": 29.080078125,
+          "lower": 3,
+          "rootStats": {
+            "regret": 265,
+            "greedy": 33,
+            "upper": 33,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 265,
+          "greedyStates": 33,
+          "upperEntries": 33,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 33,
+          "elapsedMs": 2
+        },
+        {
+          "d": 1,
+          "value": 28.412109375,
+          "upper": 29.080078125,
+          "lower": 6,
+          "rootStats": {
+            "regret": 1107,
+            "greedy": 216,
+            "upper": 216,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 1293,
+          "greedyStates": 286,
+          "upperEntries": 318,
+          "lowerEntries": 169,
+          "evaluatedAlternatives": 51,
+          "prunedAlternatives": 45,
+          "policyStates": 33,
+          "elapsedMs": 7
+        },
+        {
+          "d": 2,
+          "value": 28.412109375,
+          "upper": 28.74609375,
+          "lower": 9,
+          "rootStats": {
+            "regret": 2594,
+            "greedy": 700,
+            "upper": 700,
+            "lower": 128,
+            "actions": 103,
+            "pruned": 0
+          },
+          "regretStates": 2794,
+          "greedyStates": 845,
+          "upperEntries": 958,
+          "lowerEntries": 799,
+          "evaluatedAlternatives": 341,
+          "prunedAlternatives": 125,
+          "policyStates": 33,
+          "elapsedMs": 17
+        },
+        {
+          "d": 3,
+          "value": 28.271484375,
+          "upper": 28.74609375,
+          "lower": 16.546875,
+          "rootStats": {
+            "regret": 4303,
+            "greedy": 1580,
+            "upper": 1580,
+            "lower": 555,
+            "actions": 609,
+            "pruned": 49
+          },
+          "regretStates": 4341,
+          "greedyStates": 1637,
+          "upperEntries": 1916,
+          "lowerEntries": 2264,
+          "evaluatedAlternatives": 1208,
+          "prunedAlternatives": 340,
+          "policyStates": 34,
+          "elapsedMs": 29
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 23,
+      "k": 8,
+      "reference": 3.048828125,
+      "out": [
+        {
+          "d": 0,
+          "value": 3.27734375,
+          "upper": 3.27734375,
+          "lower": 1,
+          "rootStats": {
+            "regret": 137,
+            "greedy": 14,
+            "upper": 14,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 137,
+          "greedyStates": 14,
+          "upperEntries": 14,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 14,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 3.13671875,
+          "upper": 3.27734375,
+          "lower": 1.25,
+          "rootStats": {
+            "regret": 163,
+            "greedy": 16,
+            "upper": 16,
+            "lower": 16,
+            "actions": 1,
+            "pruned": 6
+          },
+          "regretStates": 615,
+          "greedyStates": 110,
+          "upperEntries": 121,
+          "lowerEntries": 82,
+          "evaluatedAlternatives": 18,
+          "prunedAlternatives": 30,
+          "policyStates": 12,
+          "elapsedMs": 3
+        },
+        {
+          "d": 2,
+          "value": 3.048828125,
+          "upper": 3.13671875,
+          "lower": 2,
+          "rootStats": {
+            "regret": 717,
+            "greedy": 110,
+            "upper": 110,
+            "lower": 114,
+            "actions": 11,
+            "pruned": 14
+          },
+          "regretStates": 1365,
+          "greedyStates": 345,
+          "upperEntries": 414,
+          "lowerEntries": 454,
+          "evaluatedAlternatives": 182,
+          "prunedAlternatives": 78,
+          "policyStates": 12,
+          "elapsedMs": 8
+        },
+        {
+          "d": 3,
+          "value": 3.048828125,
+          "upper": 3.13671875,
+          "lower": 2.328125,
+          "rootStats": {
+            "regret": 1545,
+            "greedy": 270,
+            "upper": 270,
+            "lower": 463,
+            "actions": 48,
+            "pruned": 37
+          },
+          "regretStates": 2079,
+          "greedyStates": 541,
+          "upperEntries": 728,
+          "lowerEntries": 1335,
+          "evaluatedAlternatives": 406,
+          "prunedAlternatives": 298,
+          "policyStates": 12,
+          "elapsedMs": 13
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 24,
+      "k": 8,
+      "reference": 5.33203125,
+      "out": [
+        {
+          "d": 0,
+          "value": 7.66796875,
+          "upper": 7.66796875,
+          "lower": 1,
+          "rootStats": {
+            "regret": 67,
+            "greedy": 6,
+            "upper": 6,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 67,
+          "greedyStates": 6,
+          "upperEntries": 6,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 6,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 5.83203125,
+          "upper": 5.83203125,
+          "lower": 1.5,
+          "rootStats": {
+            "regret": 326,
+            "greedy": 42,
+            "upper": 42,
+            "lower": 16,
+            "actions": 4,
+            "pruned": 3
+          },
+          "regretStates": 534,
+          "greedyStates": 73,
+          "upperEntries": 80,
+          "lowerEntries": 71,
+          "evaluatedAlternatives": 24,
+          "prunedAlternatives": 14,
+          "policyStates": 8,
+          "elapsedMs": 3
+        },
+        {
+          "d": 2,
+          "value": 5.33203125,
+          "upper": 5.33203125,
+          "lower": 2,
+          "rootStats": {
+            "regret": 825,
+            "greedy": 119,
+            "upper": 119,
+            "lower": 112,
+            "actions": 31,
+            "pruned": 30
+          },
+          "regretStates": 988,
+          "greedyStates": 159,
+          "upperEntries": 198,
+          "lowerEntries": 325,
+          "evaluatedAlternatives": 126,
+          "prunedAlternatives": 82,
+          "policyStates": 7,
+          "elapsedMs": 6
+        },
+        {
+          "d": 3,
+          "value": 5.33203125,
+          "upper": 5.33203125,
+          "lower": 3.21875,
+          "rootStats": {
+            "regret": 1441,
+            "greedy": 197,
+            "upper": 197,
+            "lower": 450,
+            "actions": 101,
+            "pruned": 125
+          },
+          "regretStates": 1760,
+          "greedyStates": 264,
+          "upperEntries": 337,
+          "lowerEntries": 1005,
+          "evaluatedAlternatives": 253,
+          "prunedAlternatives": 243,
+          "policyStates": 7,
+          "elapsedMs": 14
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 25,
+      "k": 8,
+      "reference": 13.5078125,
+      "out": [
+        {
+          "d": 0,
+          "value": 13.7578125,
+          "upper": 13.7578125,
+          "lower": 1,
+          "rootStats": {
+            "regret": 129,
+            "greedy": 11,
+            "upper": 11,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 129,
+          "greedyStates": 11,
+          "upperEntries": 11,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 11,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 13.5078125,
+          "upper": 13.7578125,
+          "lower": 2,
+          "rootStats": {
+            "regret": 754,
+            "greedy": 111,
+            "upper": 111,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 789,
+          "greedyStates": 122,
+          "upperEntries": 129,
+          "lowerEntries": 76,
+          "evaluatedAlternatives": 26,
+          "prunedAlternatives": 14,
+          "policyStates": 8,
+          "elapsedMs": 6
+        },
+        {
+          "d": 2,
+          "value": 13.5078125,
+          "upper": 13.5078125,
+          "lower": 3,
+          "rootStats": {
+            "regret": 2198,
+            "greedy": 488,
+            "upper": 488,
+            "lower": 122,
+            "actions": 91,
+            "pruned": 12
+          },
+          "regretStates": 2241,
+          "greedyStates": 523,
+          "upperEntries": 564,
+          "lowerEntries": 434,
+          "evaluatedAlternatives": 210,
+          "prunedAlternatives": 79,
+          "policyStates": 8,
+          "elapsedMs": 13
+        },
+        {
+          "d": 3,
+          "value": 13.5078125,
+          "upper": 13.5078125,
+          "lower": 5.75,
+          "rootStats": {
+            "regret": 4068,
+            "greedy": 1242,
+            "upper": 1242,
+            "lower": 493,
+            "actions": 478,
+            "pruned": 145
+          },
+          "regretStates": 4135,
+          "greedyStates": 1301,
+          "upperEntries": 1413,
+          "lowerEntries": 1337,
+          "evaluatedAlternatives": 753,
+          "prunedAlternatives": 339,
+          "policyStates": 8,
+          "elapsedMs": 27
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 26,
+      "k": 8,
+      "reference": 8.4471435546875,
+      "out": [
+        {
+          "d": 0,
+          "value": 8.5350341796875,
+          "upper": 8.5350341796875,
+          "lower": 1,
+          "rootStats": {
+            "regret": 211,
+            "greedy": 24,
+            "upper": 24,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 211,
+          "greedyStates": 24,
+          "upperEntries": 24,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 24,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 8.4998779296875,
+          "upper": 8.5057373046875,
+          "lower": 2,
+          "rootStats": {
+            "regret": 1015,
+            "greedy": 163,
+            "upper": 163,
+            "lower": 17,
+            "actions": 6,
+            "pruned": 1
+          },
+          "regretStates": 1126,
+          "greedyStates": 204,
+          "upperEntries": 224,
+          "lowerEntries": 142,
+          "evaluatedAlternatives": 49,
+          "prunedAlternatives": 25,
+          "policyStates": 21,
+          "elapsedMs": 6
+        },
+        {
+          "d": 2,
+          "value": 8.4822998046875,
+          "upper": 8.5057373046875,
+          "lower": 4.8125,
+          "rootStats": {
+            "regret": 2336,
+            "greedy": 514,
+            "upper": 514,
+            "lower": 127,
+            "actions": 76,
+            "pruned": 15
+          },
+          "regretStates": 2738,
+          "greedyStates": 736,
+          "upperEntries": 851,
+          "lowerEntries": 742,
+          "evaluatedAlternatives": 347,
+          "prunedAlternatives": 132,
+          "policyStates": 23,
+          "elapsedMs": 18
+        },
+        {
+          "d": 3,
+          "value": 8.4471435546875,
+          "upper": 8.4822998046875,
+          "lower": 6.546875,
+          "rootStats": {
+            "regret": 3805,
+            "greedy": 1035,
+            "upper": 1035,
+            "lower": 547,
+            "actions": 385,
+            "pruned": 116
+          },
+          "regretStates": 4067,
+          "greedyStates": 1202,
+          "upperEntries": 1453,
+          "lowerEntries": 2202,
+          "evaluatedAlternatives": 815,
+          "prunedAlternatives": 430,
+          "policyStates": 23,
+          "elapsedMs": 29
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 27,
+      "k": 8,
+      "reference": 9.3203125,
+      "out": [
+        {
+          "d": 0,
+          "value": 9.625,
+          "upper": 9.625,
+          "lower": 1,
+          "rootStats": {
+            "regret": 197,
+            "greedy": 21,
+            "upper": 21,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 197,
+          "greedyStates": 21,
+          "upperEntries": 21,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 21,
+          "elapsedMs": 0
+        },
+        {
+          "d": 1,
+          "value": 9.53125,
+          "upper": 9.625,
+          "lower": 2,
+          "rootStats": {
+            "regret": 780,
+            "greedy": 114,
+            "upper": 114,
+            "lower": 17,
+            "actions": 5,
+            "pruned": 2
+          },
+          "regretStates": 996,
+          "greedyStates": 176,
+          "upperEntries": 190,
+          "lowerEntries": 111,
+          "evaluatedAlternatives": 35,
+          "prunedAlternatives": 28,
+          "policyStates": 15,
+          "elapsedMs": 5
+        },
+        {
+          "d": 2,
+          "value": 9.3203125,
+          "upper": 9.53125,
+          "lower": 3,
+          "rootStats": {
+            "regret": 1913,
+            "greedy": 370,
+            "upper": 370,
+            "lower": 127,
+            "actions": 57,
+            "pruned": 22
+          },
+          "regretStates": 2261,
+          "greedyStates": 557,
+          "upperEntries": 649,
+          "lowerEntries": 672,
+          "evaluatedAlternatives": 308,
+          "prunedAlternatives": 127,
+          "policyStates": 16,
+          "elapsedMs": 13
+        },
+        {
+          "d": 3,
+          "value": 9.3203125,
+          "upper": 9.4921875,
+          "lower": 4,
+          "rootStats": {
+            "regret": 3168,
+            "greedy": 769,
+            "upper": 769,
+            "lower": 541,
+            "actions": 271,
+            "pruned": 123
+          },
+          "regretStates": 3618,
+          "greedyStates": 1013,
+          "upperEntries": 1258,
+          "lowerEntries": 1932,
+          "evaluatedAlternatives": 820,
+          "prunedAlternatives": 436,
+          "policyStates": 16,
+          "elapsedMs": 23
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 28,
+      "k": 8,
+      "reference": 13.453125,
+      "out": [
+        {
+          "d": 0,
+          "value": 13.734375,
+          "upper": 13.734375,
+          "lower": 1,
+          "rootStats": {
+            "regret": 181,
+            "greedy": 17,
+            "upper": 17,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 181,
+          "greedyStates": 17,
+          "upperEntries": 17,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 17,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 13.453125,
+          "upper": 13.578125,
+          "lower": 2,
+          "rootStats": {
+            "regret": 966,
+            "greedy": 150,
+            "upper": 150,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 1216,
+          "greedyStates": 213,
+          "upperEntries": 229,
+          "lowerEntries": 136,
+          "evaluatedAlternatives": 61,
+          "prunedAlternatives": 12,
+          "policyStates": 17,
+          "elapsedMs": 5
+        },
+        {
+          "d": 2,
+          "value": 13.453125,
+          "upper": 13.578125,
+          "lower": 3,
+          "rootStats": {
+            "regret": 2545,
+            "greedy": 585,
+            "upper": 585,
+            "lower": 128,
+            "actions": 95,
+            "pruned": 8
+          },
+          "regretStates": 2875,
+          "greedyStates": 748,
+          "upperEntries": 871,
+          "lowerEntries": 716,
+          "evaluatedAlternatives": 465,
+          "prunedAlternatives": 85,
+          "policyStates": 17,
+          "elapsedMs": 17
+        },
+        {
+          "d": 3,
+          "value": 13.453125,
+          "upper": 13.453125,
+          "lower": 5.75,
+          "rootStats": {
+            "regret": 4310,
+            "greedy": 1363,
+            "upper": 1363,
+            "lower": 550,
+            "actions": 529,
+            "pruned": 109
+          },
+          "regretStates": 4662,
+          "greedyStates": 1601,
+          "upperEntries": 1950,
+          "lowerEntries": 2058,
+          "evaluatedAlternatives": 1430,
+          "prunedAlternatives": 390,
+          "policyStates": 17,
+          "elapsedMs": 31
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 29,
+      "k": 8,
+      "reference": 10.6241455078125,
+      "out": [
+        {
+          "d": 0,
+          "value": 11.4703369140625,
+          "upper": 11.4703369140625,
+          "lower": 1,
+          "rootStats": {
+            "regret": 269,
+            "greedy": 32,
+            "upper": 32,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 269,
+          "greedyStates": 32,
+          "upperEntries": 32,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 32,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 10.6827392578125,
+          "upper": 11.4703369140625,
+          "lower": 2,
+          "rootStats": {
+            "regret": 1220,
+            "greedy": 216,
+            "upper": 216,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 1449,
+          "greedyStates": 292,
+          "upperEntries": 317,
+          "lowerEntries": 146,
+          "evaluatedAlternatives": 56,
+          "prunedAlternatives": 25,
+          "policyStates": 26,
+          "elapsedMs": 10
+        },
+        {
+          "d": 2,
+          "value": 10.6241455078125,
+          "upper": 10.8834228515625,
+          "lower": 5,
+          "rootStats": {
+            "regret": 2513,
+            "greedy": 576,
+            "upper": 576,
+            "lower": 125,
+            "actions": 69,
+            "pruned": 10
+          },
+          "regretStates": 3100,
+          "greedyStates": 856,
+          "upperEntries": 968,
+          "lowerEntries": 668,
+          "evaluatedAlternatives": 373,
+          "prunedAlternatives": 102,
+          "policyStates": 21,
+          "elapsedMs": 19
+        },
+        {
+          "d": 3,
+          "value": 10.6241455078125,
+          "upper": 10.7896728515625,
+          "lower": 6.875,
+          "rootStats": {
+            "regret": 3566,
+            "greedy": 983,
+            "upper": 983,
+            "lower": 515,
+            "actions": 314,
+            "pruned": 95
+          },
+          "regretStates": 4119,
+          "greedyStates": 1239,
+          "upperEntries": 1574,
+          "lowerEntries": 1846,
+          "evaluatedAlternatives": 1061,
+          "prunedAlternatives": 409,
+          "policyStates": 21,
+          "elapsedMs": 28
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 30,
+      "k": 8,
+      "reference": 13.30078125,
+      "out": [
+        {
+          "d": 0,
+          "value": 18.775390625,
+          "upper": 18.775390625,
+          "lower": 1,
+          "rootStats": {
+            "regret": 363,
+            "greedy": 50,
+            "upper": 50,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 363,
+          "greedyStates": 50,
+          "upperEntries": 50,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 50,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 14.38818359375,
+          "upper": 15.078125,
+          "lower": 2,
+          "rootStats": {
+            "regret": 1498,
+            "greedy": 297,
+            "upper": 297,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 2136,
+          "greedyStates": 515,
+          "upperEntries": 560,
+          "lowerEntries": 230,
+          "evaluatedAlternatives": 84,
+          "prunedAlternatives": 44,
+          "policyStates": 46,
+          "elapsedMs": 13
+        },
+        {
+          "d": 2,
+          "value": 13.3203125,
+          "upper": 13.8271484375,
+          "lower": 3,
+          "rootStats": {
+            "regret": 3146,
+            "greedy": 867,
+            "upper": 867,
+            "lower": 128,
+            "actions": 99,
+            "pruned": 4
+          },
+          "regretStates": 3248,
+          "greedyStates": 980,
+          "upperEntries": 1136,
+          "lowerEntries": 947,
+          "evaluatedAlternatives": 439,
+          "prunedAlternatives": 183,
+          "policyStates": 34,
+          "elapsedMs": 26
+        },
+        {
+          "d": 3,
+          "value": 13.32177734375,
+          "upper": 13.5458984375,
+          "lower": 5.90625,
+          "rootStats": {
+            "regret": 4834,
+            "greedy": 1797,
+            "upper": 1797,
+            "lower": 557,
+            "actions": 567,
+            "pruned": 86
+          },
+          "regretStates": 4889,
+          "greedyStates": 1892,
+          "upperEntries": 2261,
+          "lowerEntries": 2524,
+          "evaluatedAlternatives": 1288,
+          "prunedAlternatives": 592,
+          "policyStates": 33,
+          "elapsedMs": 37
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 31,
+      "k": 8,
+      "reference": 11.1552734375,
+      "out": [
+        {
+          "d": 0,
+          "value": 11.9580078125,
+          "upper": 11.9580078125,
+          "lower": 1,
+          "rootStats": {
+            "regret": 369,
+            "greedy": 44,
+            "upper": 44,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 369,
+          "greedyStates": 44,
+          "upperEntries": 44,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 44,
+          "elapsedMs": 2
+        },
+        {
+          "d": 1,
+          "value": 11.2109375,
+          "upper": 11.451171875,
+          "lower": 2,
+          "rootStats": {
+            "regret": 1603,
+            "greedy": 296,
+            "upper": 296,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 2205,
+          "greedyStates": 469,
+          "upperEntries": 498,
+          "lowerEntries": 188,
+          "evaluatedAlternatives": 82,
+          "prunedAlternatives": 23,
+          "policyStates": 30,
+          "elapsedMs": 14
+        },
+        {
+          "d": 2,
+          "value": 11.1552734375,
+          "upper": 11.451171875,
+          "lower": 3,
+          "rootStats": {
+            "regret": 3482,
+            "greedy": 914,
+            "upper": 914,
+            "lower": 128,
+            "actions": 97,
+            "pruned": 6
+          },
+          "regretStates": 4157,
+          "greedyStates": 1237,
+          "upperEntries": 1406,
+          "lowerEntries": 914,
+          "evaluatedAlternatives": 549,
+          "prunedAlternatives": 130,
+          "policyStates": 26,
+          "elapsedMs": 27
+        },
+        {
+          "d": 3,
+          "value": 11.1552734375,
+          "upper": 11.37890625,
+          "lower": 4,
+          "rootStats": {
+            "regret": 5091,
+            "greedy": 1764,
+            "upper": 1764,
+            "lower": 555,
+            "actions": 515,
+            "pruned": 66
+          },
+          "regretStates": 5486,
+          "greedyStates": 2084,
+          "upperEntries": 2641,
+          "lowerEntries": 2503,
+          "evaluatedAlternatives": 1852,
+          "prunedAlternatives": 479,
+          "policyStates": 26,
+          "elapsedMs": 39
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 32,
+      "k": 8,
+      "reference": 15.95166015625,
+      "out": [
+        {
+          "d": 0,
+          "value": 15.99853515625,
+          "upper": 15.99853515625,
+          "lower": 1,
+          "rootStats": {
+            "regret": 223,
+            "greedy": 25,
+            "upper": 25,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 223,
+          "greedyStates": 25,
+          "upperEntries": 25,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 25,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 15.95166015625,
+          "upper": 15.99853515625,
+          "lower": 4,
+          "rootStats": {
+            "regret": 1104,
+            "greedy": 199,
+            "upper": 199,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 1152,
+          "greedyStates": 226,
+          "upperEntries": 249,
+          "lowerEntries": 156,
+          "evaluatedAlternatives": 59,
+          "prunedAlternatives": 23,
+          "policyStates": 24,
+          "elapsedMs": 6
+        },
+        {
+          "d": 2,
+          "value": 15.95166015625,
+          "upper": 15.99853515625,
+          "lower": 7,
+          "rootStats": {
+            "regret": 2768,
+            "greedy": 727,
+            "upper": 727,
+            "lower": 127,
+            "actions": 100,
+            "pruned": 3
+          },
+          "regretStates": 2865,
+          "greedyStates": 830,
+          "upperEntries": 925,
+          "lowerEntries": 775,
+          "evaluatedAlternatives": 339,
+          "prunedAlternatives": 114,
+          "policyStates": 24,
+          "elapsedMs": 17
+        },
+        {
+          "d": 3,
+          "value": 15.95166015625,
+          "upper": 15.95166015625,
+          "lower": 9.953125,
+          "rootStats": {
+            "regret": 4437,
+            "greedy": 1552,
+            "upper": 1552,
+            "lower": 545,
+            "actions": 482,
+            "pruned": 62
+          },
+          "regretStates": 4516,
+          "greedyStates": 1634,
+          "upperEntries": 1771,
+          "lowerEntries": 2162,
+          "evaluatedAlternatives": 699,
+          "prunedAlternatives": 327,
+          "policyStates": 24,
+          "elapsedMs": 26
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 33,
+      "k": 8,
+      "reference": 9.708984375,
+      "out": [
+        {
+          "d": 0,
+          "value": 13.986328125,
+          "upper": 13.986328125,
+          "lower": 1,
+          "rootStats": {
+            "regret": 157,
+            "greedy": 16,
+            "upper": 16,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 157,
+          "greedyStates": 16,
+          "upperEntries": 16,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 16,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 9.900390625,
+          "upper": 10.029296875,
+          "lower": 2,
+          "rootStats": {
+            "regret": 795,
+            "greedy": 133,
+            "upper": 133,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 1610,
+          "greedyStates": 325,
+          "upperEntries": 347,
+          "lowerEntries": 165,
+          "evaluatedAlternatives": 69,
+          "prunedAlternatives": 19,
+          "policyStates": 23,
+          "elapsedMs": 8
+        },
+        {
+          "d": 2,
+          "value": 9.900390625,
+          "upper": 9.900390625,
+          "lower": 3,
+          "rootStats": {
+            "regret": 1986,
+            "greedy": 448,
+            "upper": 448,
+            "lower": 122,
+            "actions": 71,
+            "pruned": 8
+          },
+          "regretStates": 3218,
+          "greedyStates": 883,
+          "upperEntries": 1014,
+          "lowerEntries": 824,
+          "evaluatedAlternatives": 408,
+          "prunedAlternatives": 136,
+          "policyStates": 23,
+          "elapsedMs": 19
+        },
+        {
+          "d": 3,
+          "value": 9.708984375,
+          "upper": 9.755859375,
+          "lower": 5.53125,
+          "rootStats": {
+            "regret": 3303,
+            "greedy": 916,
+            "upper": 916,
+            "lower": 494,
+            "actions": 346,
+            "pruned": 88
+          },
+          "regretStates": 3945,
+          "greedyStates": 1208,
+          "upperEntries": 1549,
+          "lowerEntries": 2029,
+          "evaluatedAlternatives": 1159,
+          "prunedAlternatives": 415,
+          "policyStates": 24,
+          "elapsedMs": 25
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 34,
+      "k": 8,
+      "reference": 17.3173828125,
+      "out": [
+        {
+          "d": 0,
+          "value": 17.6923828125,
+          "upper": 17.6923828125,
+          "lower": 3,
+          "rootStats": {
+            "regret": 303,
+            "greedy": 36,
+            "upper": 36,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 303,
+          "greedyStates": 36,
+          "upperEntries": 36,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 36,
+          "elapsedMs": 2
+        },
+        {
+          "d": 1,
+          "value": 17.3173828125,
+          "upper": 17.6923828125,
+          "lower": 6,
+          "rootStats": {
+            "regret": 1339,
+            "greedy": 245,
+            "upper": 245,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 1523,
+          "greedyStates": 312,
+          "upperEntries": 337,
+          "lowerEntries": 169,
+          "evaluatedAlternatives": 49,
+          "prunedAlternatives": 39,
+          "policyStates": 26,
+          "elapsedMs": 9
+        },
+        {
+          "d": 2,
+          "value": 17.3525390625,
+          "upper": 17.468994140625,
+          "lower": 9,
+          "rootStats": {
+            "regret": 3049,
+            "greedy": 808,
+            "upper": 808,
+            "lower": 127,
+            "actions": 95,
+            "pruned": 8
+          },
+          "regretStates": 3237,
+          "greedyStates": 945,
+          "upperEntries": 1062,
+          "lowerEntries": 907,
+          "evaluatedAlternatives": 351,
+          "prunedAlternatives": 160,
+          "policyStates": 28,
+          "elapsedMs": 18
+        },
+        {
+          "d": 3,
+          "value": 17.3525390625,
+          "upper": 17.443359375,
+          "lower": 10.734375,
+          "rootStats": {
+            "regret": 4282,
+            "greedy": 1378,
+            "upper": 1378,
+            "lower": 543,
+            "actions": 354,
+            "pruned": 105
+          },
+          "regretStates": 4899,
+          "greedyStates": 1773,
+          "upperEntries": 2042,
+          "lowerEntries": 2473,
+          "evaluatedAlternatives": 998,
+          "prunedAlternatives": 389,
+          "policyStates": 28,
+          "elapsedMs": 36
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 35,
+      "k": 8,
+      "reference": 13.966552734375,
+      "out": [
+        {
+          "d": 0,
+          "value": 16.224365234375,
+          "upper": 16.224365234375,
+          "lower": 1,
+          "rootStats": {
+            "regret": 199,
+            "greedy": 24,
+            "upper": 24,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 199,
+          "greedyStates": 24,
+          "upperEntries": 24,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 24,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 14.489990234375,
+          "upper": 15.278076171875,
+          "lower": 2,
+          "rootStats": {
+            "regret": 918,
+            "greedy": 147,
+            "upper": 147,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 1257,
+          "greedyStates": 240,
+          "upperEntries": 260,
+          "lowerEntries": 131,
+          "evaluatedAlternatives": 60,
+          "prunedAlternatives": 15,
+          "policyStates": 21,
+          "elapsedMs": 7
+        },
+        {
+          "d": 2,
+          "value": 13.966552734375,
+          "upper": 14.373779296875,
+          "lower": 2.9375,
+          "rootStats": {
+            "regret": 2262,
+            "greedy": 516,
+            "upper": 516,
+            "lower": 122,
+            "actions": 94,
+            "pruned": 9
+          },
+          "regretStates": 3141,
+          "greedyStates": 877,
+          "upperEntries": 986,
+          "lowerEntries": 732,
+          "evaluatedAlternatives": 354,
+          "prunedAlternatives": 141,
+          "policyStates": 22,
+          "elapsedMs": 24
+        },
+        {
+          "d": 3,
+          "value": 14.114990234375,
+          "upper": 14.322998046875,
+          "lower": 5.484375,
+          "rootStats": {
+            "regret": 3917,
+            "greedy": 1207,
+            "upper": 1207,
+            "lower": 491,
+            "actions": 493,
+            "pruned": 125
+          },
+          "regretStates": 4615,
+          "greedyStates": 1599,
+          "upperEntries": 1890,
+          "lowerEntries": 2055,
+          "evaluatedAlternatives": 1117,
+          "prunedAlternatives": 520,
+          "policyStates": 23,
+          "elapsedMs": 44
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 36,
+      "k": 8,
+      "reference": 6.8221435546875,
+      "out": [
+        {
+          "d": 0,
+          "value": 7.1160888671875,
+          "upper": 7.1160888671875,
+          "lower": 1,
+          "rootStats": {
+            "regret": 165,
+            "greedy": 20,
+            "upper": 20,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 165,
+          "greedyStates": 20,
+          "upperEntries": 20,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 20,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 6.8973388671875,
+          "upper": 7.1160888671875,
+          "lower": 2,
+          "rootStats": {
+            "regret": 665,
+            "greedy": 121,
+            "upper": 121,
+            "lower": 16,
+            "actions": 5,
+            "pruned": 2
+          },
+          "regretStates": 892,
+          "greedyStates": 180,
+          "upperEntries": 193,
+          "lowerEntries": 92,
+          "evaluatedAlternatives": 37,
+          "prunedAlternatives": 10,
+          "policyStates": 14,
+          "elapsedMs": 6
+        },
+        {
+          "d": 2,
+          "value": 6.8221435546875,
+          "upper": 6.9910888671875,
+          "lower": 3,
+          "rootStats": {
+            "regret": 1528,
+            "greedy": 351,
+            "upper": 351,
+            "lower": 113,
+            "actions": 51,
+            "pruned": 22
+          },
+          "regretStates": 2067,
+          "greedyStates": 645,
+          "upperEntries": 736,
+          "lowerEntries": 529,
+          "evaluatedAlternatives": 293,
+          "prunedAlternatives": 80,
+          "policyStates": 17,
+          "elapsedMs": 16
+        },
+        {
+          "d": 3,
+          "value": 6.8221435546875,
+          "upper": 6.9041748046875,
+          "lower": 3.75,
+          "rootStats": {
+            "regret": 2518,
+            "greedy": 636,
+            "upper": 636,
+            "lower": 461,
+            "actions": 234,
+            "pruned": 109
+          },
+          "regretStates": 2962,
+          "greedyStates": 1017,
+          "upperEntries": 1332,
+          "lowerEntries": 1507,
+          "evaluatedAlternatives": 989,
+          "prunedAlternatives": 349,
+          "policyStates": 17,
+          "elapsedMs": 19
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 37,
+      "k": 8,
+      "reference": 18.8427734375,
+      "out": [
+        {
+          "d": 0,
+          "value": 20.7802734375,
+          "upper": 20.7802734375,
+          "lower": 1,
+          "rootStats": {
+            "regret": 295,
+            "greedy": 31,
+            "upper": 31,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 295,
+          "greedyStates": 31,
+          "upperEntries": 31,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 31,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 18.8427734375,
+          "upper": 19.8310546875,
+          "lower": 2,
+          "rootStats": {
+            "regret": 1497,
+            "greedy": 255,
+            "upper": 255,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 1950,
+          "greedyStates": 361,
+          "upperEntries": 371,
+          "lowerEntries": 93,
+          "evaluatedAlternatives": 38,
+          "prunedAlternatives": 12,
+          "policyStates": 11,
+          "elapsedMs": 10
+        },
+        {
+          "d": 2,
+          "value": 18.8427734375,
+          "upper": 19.4052734375,
+          "lower": 3,
+          "rootStats": {
+            "regret": 3528,
+            "greedy": 897,
+            "upper": 897,
+            "lower": 127,
+            "actions": 102,
+            "pruned": 1
+          },
+          "regretStates": 4118,
+          "greedyStates": 1145,
+          "upperEntries": 1215,
+          "lowerEntries": 529,
+          "evaluatedAlternatives": 310,
+          "prunedAlternatives": 67,
+          "policyStates": 11,
+          "elapsedMs": 22
+        },
+        {
+          "d": 3,
+          "value": 18.8427734375,
+          "upper": 18.8427734375,
+          "lower": 4,
+          "rootStats": {
+            "regret": 5282,
+            "greedy": 1939,
+            "upper": 1939,
+            "lower": 544,
+            "actions": 619,
+            "pruned": 34
+          },
+          "regretStates": 5692,
+          "greedyStates": 2233,
+          "upperEntries": 2473,
+          "lowerEntries": 1627,
+          "evaluatedAlternatives": 1229,
+          "prunedAlternatives": 278,
+          "policyStates": 11,
+          "elapsedMs": 32
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 38,
+      "k": 8,
+      "reference": 9.416015625,
+      "out": [
+        {
+          "d": 0,
+          "value": 10.15625,
+          "upper": 10.15625,
+          "lower": 1,
+          "rootStats": {
+            "regret": 513,
+            "greedy": 85,
+            "upper": 85,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 513,
+          "greedyStates": 85,
+          "upperEntries": 85,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 85,
+          "elapsedMs": 3
+        },
+        {
+          "d": 1,
+          "value": 9.431640625,
+          "upper": 9.9609375,
+          "lower": 2,
+          "rootStats": {
+            "regret": 1761,
+            "greedy": 341,
+            "upper": 341,
+            "lower": 17,
+            "actions": 6,
+            "pruned": 1
+          },
+          "regretStates": 2683,
+          "greedyStates": 630,
+          "upperEntries": 692,
+          "lowerEntries": 260,
+          "evaluatedAlternatives": 95,
+          "prunedAlternatives": 47,
+          "policyStates": 63,
+          "elapsedMs": 14
+        },
+        {
+          "d": 2,
+          "value": 9.431640625,
+          "upper": 9.875,
+          "lower": 3,
+          "rootStats": {
+            "regret": 3491,
+            "greedy": 839,
+            "upper": 839,
+            "lower": 129,
+            "actions": 78,
+            "pruned": 13
+          },
+          "regretStates": 4333,
+          "greedyStates": 1273,
+          "upperEntries": 1554,
+          "lowerEntries": 1220,
+          "evaluatedAlternatives": 579,
+          "prunedAlternatives": 240,
+          "policyStates": 63,
+          "elapsedMs": 24
+        },
+        {
+          "d": 3,
+          "value": 9.439453125,
+          "upper": 9.8046875,
+          "lower": 3.875,
+          "rootStats": {
+            "regret": 4704,
+            "greedy": 1360,
+            "upper": 1360,
+            "lower": 574,
+            "actions": 416,
+            "pruned": 95
+          },
+          "regretStates": 5375,
+          "greedyStates": 1787,
+          "upperEntries": 2506,
+          "lowerEntries": 3166,
+          "evaluatedAlternatives": 1710,
+          "prunedAlternatives": 737,
+          "policyStates": 63,
+          "elapsedMs": 39
+        }
+      ]
+    },
+    {
+      "group": "vol23",
+      "case": 39,
+      "k": 8,
+      "reference": 12.414794921875,
+      "out": [
+        {
+          "d": 0,
+          "value": 13.315673828125,
+          "upper": 13.315673828125,
+          "lower": 1,
+          "rootStats": {
+            "regret": 315,
+            "greedy": 46,
+            "upper": 46,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 315,
+          "greedyStates": 46,
+          "upperEntries": 46,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 46,
+          "elapsedMs": 1
+        },
+        {
+          "d": 1,
+          "value": 12.867431640625,
+          "upper": 12.874755859375,
+          "lower": 2,
+          "rootStats": {
+            "regret": 1249,
+            "greedy": 235,
+            "upper": 235,
+            "lower": 17,
+            "actions": 7,
+            "pruned": 0
+          },
+          "regretStates": 1787,
+          "greedyStates": 400,
+          "upperEntries": 445,
+          "lowerEntries": 221,
+          "evaluatedAlternatives": 81,
+          "prunedAlternatives": 41,
+          "policyStates": 46,
+          "elapsedMs": 10
+        },
+        {
+          "d": 2,
+          "value": 12.414794921875,
+          "upper": 12.7099609375,
+          "lower": 4.8125,
+          "rootStats": {
+            "regret": 2677,
+            "greedy": 724,
+            "upper": 724,
+            "lower": 125,
+            "actions": 85,
+            "pruned": 18
+          },
+          "regretStates": 3071,
+          "greedyStates": 959,
+          "upperEntries": 1120,
+          "lowerEntries": 912,
+          "evaluatedAlternatives": 432,
+          "prunedAlternatives": 151,
+          "policyStates": 39,
+          "elapsedMs": 18
+        },
+        {
+          "d": 3,
+          "value": 12.414794921875,
+          "upper": 12.563232421875,
+          "lower": 6.59375,
+          "rootStats": {
+            "regret": 3640,
+            "greedy": 1164,
+            "upper": 1164,
+            "lower": 518,
+            "actions": 294,
+            "pruned": 118
+          },
+          "regretStates": 4058,
+          "greedyStates": 1383,
+          "upperEntries": 1798,
+          "lowerEntries": 2348,
+          "evaluatedAlternatives": 1222,
+          "prunedAlternatives": 448,
+          "policyStates": 39,
+          "elapsedMs": 27
+        }
+      ]
+    },
+    {
+      "group": "vol24",
+      "case": 0,
+      "k": 12,
+      "reference": 34.218815326690674,
+      "out": [
+        {
+          "d": 0,
+          "value": 37.579970359802246,
+          "upper": 37.579970359802246,
+          "lower": 1,
+          "rootStats": {
+            "regret": 4397,
+            "greedy": 541,
+            "upper": 541,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 4397,
+          "greedyStates": 541,
+          "upperEntries": 541,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 541,
+          "elapsedMs": 23
+        },
+        {
+          "d": 1,
+          "value": 34.90566539764404,
+          "upper": 36.627363204956055,
+          "lower": 2,
+          "rootStats": {
+            "regret": 30684,
+            "greedy": 4365,
+            "upper": 4365,
+            "lower": 25,
+            "actions": 11,
+            "pruned": 0
+          },
+          "regretStates": 62780,
+          "greedyStates": 11149,
+          "upperEntries": 11513,
+          "lowerEntries": 2341,
+          "evaluatedAlternatives": 845,
+          "prunedAlternatives": 466,
+          "policyStates": 365,
+          "elapsedMs": 359
+        },
+        {
+          "d": 2,
+          "value": 34.39493799209595,
+          "upper": 35.47948169708252,
+          "lower": 5,
+          "rootStats": {
+            "regret": 90907,
+            "greedy": 16293,
+            "upper": 16293,
+            "lower": 289,
+            "actions": 251,
+            "pruned": 0
+          },
+          "regretStates": 142705,
+          "greedyStates": 33756,
+          "upperEntries": 35614,
+          "lowerEntries": 12965,
+          "evaluatedAlternatives": 6706,
+          "prunedAlternatives": 1778,
+          "policyStates": 353,
+          "elapsedMs": 835
+        },
+        {
+          "d": 3,
+          "value": 34.35141611099243,
+          "upper": 35.00906229019165,
+          "lower": 8,
+          "rootStats": {
+            "regret": 184497,
+            "greedy": 43286,
+            "upper": 43286,
+            "lower": 2049,
+            "actions": 2627,
+            "pruned": 0
+          },
+          "regretStates": 244915,
+          "greedyStates": 75147,
+          "upperEntries": 82335,
+          "lowerEntries": 44877,
+          "evaluatedAlternatives": 31952,
+          "prunedAlternatives": 5785,
+          "policyStates": 369,
+          "elapsedMs": 1896
+        }
+      ]
+    },
+    {
+      "group": "vol24",
+      "case": 1,
+      "k": 12,
+      "reference": 22.044113159179688,
+      "out": [
+        {
+          "d": 0,
+          "value": 24.375972747802734,
+          "upper": 24.375972747802734,
+          "lower": 1,
+          "rootStats": {
+            "regret": 2049,
+            "greedy": 197,
+            "upper": 197,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 2049,
+          "greedyStates": 197,
+          "upperEntries": 197,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 197,
+          "elapsedMs": 9
+        },
+        {
+          "d": 1,
+          "value": 23.094497680664062,
+          "upper": 23.73324966430664,
+          "lower": 2,
+          "rootStats": {
+            "regret": 15148,
+            "greedy": 1909,
+            "upper": 1909,
+            "lower": 25,
+            "actions": 11,
+            "pruned": 0
+          },
+          "regretStates": 22929,
+          "greedyStates": 3426,
+          "upperEntries": 3604,
+          "lowerEntries": 1445,
+          "evaluatedAlternatives": 603,
+          "prunedAlternatives": 186,
+          "policyStates": 179,
+          "elapsedMs": 120
+        },
+        {
+          "d": 2,
+          "value": 22.711135864257812,
+          "upper": 23.59262466430664,
+          "lower": 3,
+          "rootStats": {
+            "regret": 52028,
+            "greedy": 8611,
+            "upper": 8611,
+            "lower": 289,
+            "actions": 251,
+            "pruned": 0
+          },
+          "regretStates": 76131,
+          "greedyStates": 15583,
+          "upperEntries": 16822,
+          "lowerEntries": 9135,
+          "evaluatedAlternatives": 5286,
+          "prunedAlternatives": 1183,
+          "policyStates": 183,
+          "elapsedMs": 466
+        },
+        {
+          "d": 3,
+          "value": 22.046676635742188,
+          "upper": 23.452560424804688,
+          "lower": 6,
+          "rootStats": {
+            "regret": 124044,
+            "greedy": 26917,
+            "upper": 26917,
+            "lower": 2049,
+            "actions": 2624,
+            "pruned": 3
+          },
+          "regretStates": 151613,
+          "greedyStates": 39285,
+          "upperEntries": 44303,
+          "lowerEntries": 31435,
+          "evaluatedAlternatives": 24887,
+          "prunedAlternatives": 4910,
+          "policyStates": 163,
+          "elapsedMs": 1162
+        }
+      ]
+    },
+    {
+      "group": "vol24",
+      "case": 2,
+      "k": 12,
+      "reference": 19.05548858642578,
+      "out": [
+        {
+          "d": 0,
+          "value": 25.664051055908203,
+          "upper": 25.664051055908203,
+          "lower": 1,
+          "rootStats": {
+            "regret": 2061,
+            "greedy": 206,
+            "upper": 206,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 2061,
+          "greedyStates": 206,
+          "upperEntries": 206,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 206,
+          "elapsedMs": 12
+        },
+        {
+          "d": 1,
+          "value": 19.805557250976562,
+          "upper": 22.06079864501953,
+          "lower": 4,
+          "rootStats": {
+            "regret": 11985,
+            "greedy": 1525,
+            "upper": 1525,
+            "lower": 25,
+            "actions": 11,
+            "pruned": 0
+          },
+          "regretStates": 25487,
+          "greedyStates": 3674,
+          "upperEntries": 3798,
+          "lowerEntries": 923,
+          "evaluatedAlternatives": 410,
+          "prunedAlternatives": 127,
+          "policyStates": 125,
+          "elapsedMs": 144
+        },
+        {
+          "d": 2,
+          "value": 19.155189514160156,
+          "upper": 20.043411254882812,
+          "lower": 7,
+          "rootStats": {
+            "regret": 39097,
+            "greedy": 6013,
+            "upper": 6013,
+            "lower": 285,
+            "actions": 236,
+            "pruned": 15
+          },
+          "regretStates": 64476,
+          "greedyStates": 12103,
+          "upperEntries": 12894,
+          "lowerEntries": 6071,
+          "evaluatedAlternatives": 3485,
+          "prunedAlternatives": 851,
+          "policyStates": 129,
+          "elapsedMs": 410
+        },
+        {
+          "d": 3,
+          "value": 19.091651916503906,
+          "upper": 19.67530059814453,
+          "lower": 10,
+          "rootStats": {
+            "regret": 91272,
+            "greedy": 17006,
+            "upper": 17006,
+            "lower": 1939,
+            "actions": 2204,
+            "pruned": 306
+          },
+          "regretStates": 127850,
+          "greedyStates": 29501,
+          "upperEntries": 32665,
+          "lowerEntries": 22105,
+          "evaluatedAlternatives": 16874,
+          "prunedAlternatives": 3492,
+          "policyStates": 122,
+          "elapsedMs": 884
+        }
+      ]
+    },
+    {
+      "group": "vol24",
+      "case": 3,
+      "k": 12,
+      "reference": 18.02215576171875,
+      "out": [
+        {
+          "d": 0,
+          "value": 22.045808792114258,
+          "upper": 22.045808792114258,
+          "lower": 1,
+          "rootStats": {
+            "regret": 2061,
+            "greedy": 198,
+            "upper": 198,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 2061,
+          "greedyStates": 198,
+          "upperEntries": 198,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 198,
+          "elapsedMs": 11
+        },
+        {
+          "d": 1,
+          "value": 18.541568756103516,
+          "upper": 19.88151741027832,
+          "lower": 2,
+          "rootStats": {
+            "regret": 15360,
+            "greedy": 1877,
+            "upper": 1877,
+            "lower": 25,
+            "actions": 11,
+            "pruned": 0
+          },
+          "regretStates": 29313,
+          "greedyStates": 4481,
+          "upperEntries": 4672,
+          "lowerEntries": 1432,
+          "evaluatedAlternatives": 573,
+          "prunedAlternatives": 214,
+          "policyStates": 192,
+          "elapsedMs": 194
+        },
+        {
+          "d": 2,
+          "value": 18.118114471435547,
+          "upper": 18.947708129882812,
+          "lower": 3,
+          "rootStats": {
+            "regret": 53287,
+            "greedy": 8191,
+            "upper": 8191,
+            "lower": 289,
+            "actions": 251,
+            "pruned": 0
+          },
+          "regretStates": 80530,
+          "greedyStates": 15662,
+          "upperEntries": 16729,
+          "lowerEntries": 8050,
+          "evaluatedAlternatives": 4452,
+          "prunedAlternatives": 1129,
+          "policyStates": 163,
+          "elapsedMs": 532
+        },
+        {
+          "d": 3,
+          "value": 18.02215576171875,
+          "upper": 18.741893768310547,
+          "lower": 4,
+          "rootStats": {
+            "regret": 125893,
+            "greedy": 25053,
+            "upper": 25053,
+            "lower": 2042,
+            "actions": 2547,
+            "pruned": 80
+          },
+          "regretStates": 158674,
+          "greedyStates": 38816,
+          "upperEntries": 43126,
+          "lowerEntries": 29236,
+          "evaluatedAlternatives": 21080,
+          "prunedAlternatives": 4557,
+          "policyStates": 155,
+          "elapsedMs": 1169
+        }
+      ]
+    },
+    {
+      "group": "vol24",
+      "case": 4,
+      "k": 12,
+      "reference": 14.930065155029297,
+      "out": [
+        {
+          "d": 0,
+          "value": 16.136390686035156,
+          "upper": 16.136390686035156,
+          "lower": 1,
+          "rootStats": {
+            "regret": 1989,
+            "greedy": 201,
+            "upper": 201,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 1989,
+          "greedyStates": 201,
+          "upperEntries": 201,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 201,
+          "elapsedMs": 9
+        },
+        {
+          "d": 1,
+          "value": 15.477718353271484,
+          "upper": 16.087562561035156,
+          "lower": 2,
+          "rootStats": {
+            "regret": 12147,
+            "greedy": 1638,
+            "upper": 1638,
+            "lower": 25,
+            "actions": 11,
+            "pruned": 0
+          },
+          "regretStates": 19846,
+          "greedyStates": 3001,
+          "upperEntries": 3163,
+          "lowerEntries": 1196,
+          "evaluatedAlternatives": 512,
+          "prunedAlternatives": 131,
+          "policyStates": 163,
+          "elapsedMs": 103
+        },
+        {
+          "d": 2,
+          "value": 15.27682113647461,
+          "upper": 15.971412658691406,
+          "lower": 3,
+          "rootStats": {
+            "regret": 41697,
+            "greedy": 7298,
+            "upper": 7298,
+            "lower": 289,
+            "actions": 247,
+            "pruned": 4
+          },
+          "regretStates": 64464,
+          "greedyStates": 13368,
+          "upperEntries": 14543,
+          "lowerEntries": 7589,
+          "evaluatedAlternatives": 4735,
+          "prunedAlternatives": 965,
+          "policyStates": 166,
+          "elapsedMs": 393
+        },
+        {
+          "d": 3,
+          "value": 14.930065155029297,
+          "upper": 15.707252502441406,
+          "lower": 4,
+          "rootStats": {
+            "regret": 103624,
+            "greedy": 23088,
+            "upper": 23088,
+            "lower": 2040,
+            "actions": 2481,
+            "pruned": 128
+          },
+          "regretStates": 118052,
+          "greedyStates": 31167,
+          "upperEntries": 36094,
+          "lowerEntries": 26179,
+          "evaluatedAlternatives": 23797,
+          "prunedAlternatives": 3807,
+          "policyStates": 148,
+          "elapsedMs": 789
+        }
+      ]
+    },
+    {
+      "group": "vol24",
+      "case": 5,
+      "k": 12,
+      "reference": 9.519767761230469,
+      "out": [
+        {
+          "d": 0,
+          "value": 9.597587585449219,
+          "upper": 9.597587585449219,
+          "lower": 1,
+          "rootStats": {
+            "regret": 957,
+            "greedy": 86,
+            "upper": 86,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 957,
+          "greedyStates": 86,
+          "upperEntries": 86,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 86,
+          "elapsedMs": 5
+        },
+        {
+          "d": 1,
+          "value": 9.553916931152344,
+          "upper": 9.597587585449219,
+          "lower": 2,
+          "rootStats": {
+            "regret": 4525,
+            "greedy": 437,
+            "upper": 437,
+            "lower": 25,
+            "actions": 7,
+            "pruned": 4
+          },
+          "regretStates": 7919,
+          "greedyStates": 1093,
+          "upperEntries": 1174,
+          "lowerEntries": 695,
+          "evaluatedAlternatives": 232,
+          "prunedAlternatives": 154,
+          "policyStates": 82,
+          "elapsedMs": 37
+        },
+        {
+          "d": 2,
+          "value": 9.551170349121094,
+          "upper": 9.597587585449219,
+          "lower": 3,
+          "rootStats": {
+            "regret": 15287,
+            "greedy": 1899,
+            "upper": 1899,
+            "lower": 286,
+            "actions": 119,
+            "pruned": 52
+          },
+          "regretStates": 23080,
+          "greedyStates": 3895,
+          "upperEntries": 4330,
+          "lowerEntries": 4359,
+          "evaluatedAlternatives": 1717,
+          "prunedAlternatives": 799,
+          "policyStates": 79,
+          "elapsedMs": 127
+        },
+        {
+          "d": 3,
+          "value": 9.551170349121094,
+          "upper": 9.597587585449219,
+          "lower": 5.71875,
+          "rootStats": {
+            "regret": 38893,
+            "greedy": 6243,
+            "upper": 6243,
+            "lower": 1952,
+            "actions": 913,
+            "pruned": 473
+          },
+          "regretStates": 52029,
+          "greedyStates": 9943,
+          "upperEntries": 11544,
+          "lowerEntries": 17007,
+          "evaluatedAlternatives": 6752,
+          "prunedAlternatives": 3510,
+          "policyStates": 79,
+          "elapsedMs": 318
+        }
+      ]
+    },
+    {
+      "group": "vol24",
+      "case": 6,
+      "k": 12,
+      "reference": 17.444812774658203,
+      "out": [
+        {
+          "d": 0,
+          "value": 19.523788452148438,
+          "upper": 19.523788452148438,
+          "lower": 1,
+          "rootStats": {
+            "regret": 3901,
+            "greedy": 493,
+            "upper": 493,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 3901,
+          "greedyStates": 493,
+          "upperEntries": 493,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 493,
+          "elapsedMs": 17
+        },
+        {
+          "d": 1,
+          "value": 18.31795883178711,
+          "upper": 18.89246368408203,
+          "lower": 2,
+          "rootStats": {
+            "regret": 24183,
+            "greedy": 3619,
+            "upper": 3619,
+            "lower": 25,
+            "actions": 11,
+            "pruned": 0
+          },
+          "regretStates": 41177,
+          "greedyStates": 7110,
+          "upperEntries": 7355,
+          "lowerEntries": 1785,
+          "evaluatedAlternatives": 732,
+          "prunedAlternatives": 249,
+          "policyStates": 246,
+          "elapsedMs": 206
+        },
+        {
+          "d": 2,
+          "value": 17.686214447021484,
+          "upper": 18.72686767578125,
+          "lower": 3,
+          "rootStats": {
+            "regret": 70015,
+            "greedy": 13290,
+            "upper": 13290,
+            "lower": 289,
+            "actions": 250,
+            "pruned": 1
+          },
+          "regretStates": 104244,
+          "greedyStates": 24862,
+          "upperEntries": 26741,
+          "lowerEntries": 11760,
+          "evaluatedAlternatives": 7072,
+          "prunedAlternatives": 1471,
+          "policyStates": 285,
+          "elapsedMs": 610
+        },
+        {
+          "d": 3,
+          "value": 17.484416961669922,
+          "upper": 18.31088638305664,
+          "lower": 4,
+          "rootStats": {
+            "regret": 146677,
+            "greedy": 35790,
+            "upper": 35790,
+            "lower": 2047,
+            "actions": 2576,
+            "pruned": 51
+          },
+          "regretStates": 198923,
+          "greedyStates": 60963,
+          "upperEntries": 68796,
+          "lowerEntries": 39532,
+          "evaluatedAlternatives": 33959,
+          "prunedAlternatives": 5487,
+          "policyStates": 262,
+          "elapsedMs": 1370
+        }
+      ]
+    },
+    {
+      "group": "vol24",
+      "case": 7,
+      "k": 12,
+      "reference": 20.60715961456299,
+      "out": [
+        {
+          "d": 0,
+          "value": 24.897974014282227,
+          "upper": 24.897974014282227,
+          "lower": 1,
+          "rootStats": {
+            "regret": 3397,
+            "greedy": 398,
+            "upper": 398,
+            "lower": 1,
+            "actions": 0,
+            "pruned": 0
+          },
+          "regretStates": 3397,
+          "greedyStates": 398,
+          "upperEntries": 398,
+          "lowerEntries": 1,
+          "evaluatedAlternatives": 0,
+          "prunedAlternatives": 0,
+          "policyStates": 398,
+          "elapsedMs": 22
+        },
+        {
+          "d": 1,
+          "value": 21.377840042114258,
+          "upper": 21.982927322387695,
+          "lower": 2,
+          "rootStats": {
+            "regret": 22765,
+            "greedy": 3170,
+            "upper": 3170,
+            "lower": 25,
+            "actions": 11,
+            "pruned": 0
+          },
+          "regretStates": 53725,
+          "greedyStates": 9111,
+          "upperEntries": 9422,
+          "lowerEntries": 2119,
+          "evaluatedAlternatives": 821,
+          "prunedAlternatives": 348,
+          "policyStates": 312,
+          "elapsedMs": 361
+        },
+        {
+          "d": 2,
+          "value": 20.851548194885254,
+          "upper": 21.880525588989258,
+          "lower": 3,
+          "rootStats": {
+            "regret": 77486,
+            "greedy": 13053,
+            "upper": 13053,
+            "lower": 289,
+            "actions": 251,
+            "pruned": 0
+          },
+          "regretStates": 137807,
+          "greedyStates": 29471,
+          "upperEntries": 31117,
+          "lowerEntries": 11495,
+          "evaluatedAlternatives": 5838,
+          "prunedAlternatives": 1774,
+          "policyStates": 270,
+          "elapsedMs": 873
+        },
+        {
+          "d": 3,
+          "value": 20.645752906799316,
+          "upper": 21.734498977661133,
+          "lower": 4,
+          "rootStats": {
+            "regret": 173821,
+            "greedy": 36858,
+            "upper": 36858,
+            "lower": 2049,
+            "actions": 2569,
+            "pruned": 58
+          },
+          "regretStates": 251974,
+          "greedyStates": 70047,
+          "upperEntries": 77022,
+          "lowerEntries": 38963,
+          "evaluatedAlternatives": 29566,
+          "prunedAlternatives": 6528,
+          "policyStates": 250,
+          "elapsedMs": 1831
+        }
+      ]
+    }
+  ]
+}
