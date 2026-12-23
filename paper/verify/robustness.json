@@ -1,0 +1,126 @@
+{
+ "runners": [
+  "Get Lucky",
+  "Archive",
+  "Jords2Good",
+  "Frozen",
+  "Hypnoshark",
+  "Jhay",
+  "Jcool114"
+ ],
+ "first_race_runners": [
+  "Jords2Good",
+  "Jhay",
+  "Jcool114"
+ ],
+ "connection_sd_seconds": {
+  "median": 5.49,
+  "min": 1.52,
+  "max": 10.99
+ },
+ "second_minus_best": {
+  "by_runner": {
+   "Get Lucky": 3.97,
+   "Archive": -4.35,
+   "Jords2Good": 2.4,
+   "Frozen": -4.67,
+   "Hypnoshark": 4.8,
+   "Jhay": 9.55,
+   "Jcool114": 2.47
+  },
+  "mean": 2.024,
+  "se": 1.914,
+  "ci95": [
+   -2.66,
+   6.71
+  ]
+ },
+ "per_runner_average_first_race": {
+  "Get Lucky": {
+   "optimum": 4212.972,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 4.617,
+   "shared_moves_of_29": 4
+  },
+  "Archive": {
+   "optimum": 4164.056,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 4.35,
+   "shared_moves_of_29": 26
+  },
+  "Jords2Good": {
+   "optimum": 4340.656,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 40.767,
+   "shared_moves_of_29": 3
+  },
+  "Frozen": {
+   "optimum": 4042.272,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 4.667,
+   "shared_moves_of_29": 26
+  },
+  "Hypnoshark": {
+   "optimum": 4062.689,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 4.133,
+   "shared_moves_of_29": 26
+  },
+  "Jhay": {
+   "optimum": 4064.539,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 0.0,
+   "shared_moves_of_29": 29
+  },
+  "Jcool114": {
+   "optimum": 4098.856,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 0.283,
+   "shared_moves_of_29": 26
+  }
+ },
+ "per_runner_own_first_race": {
+  "Jords2Good": {
+   "optimum": 4341.3,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 40.767,
+   "shared_moves_of_29": 3
+  },
+  "Jhay": {
+   "optimum": 4062.8,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 0.0,
+   "shared_moves_of_29": 29
+  },
+  "Jcool114": {
+   "optimum": 4099.95,
+   "start": "DK Spaceport",
+   "loss_of_report_route": 0.283,
+   "shared_moves_of_29": 26
+  }
+ },
+ "first_race_may_be_a_connection": {
+  "optimum": 4149.265,
+  "start": "DK Spaceport",
+  "loss_of_report_route": 0.0,
+  "shared_moves_of_29": 29
+ },
+ "bootstrap": {
+  "draws": 300,
+  "seed": 1,
+  "report_route_optimal": 234,
+  "second_route_optimal": 33,
+  "distinct_optima": 5,
+  "loss_mean": 0.51,
+  "loss_p95": 2.59,
+  "loss_max": 21.19
+ },
+ "stability_radius": {
+  "seconds": 0.205082,
+  "rival": {
+   "extra_seconds": 10.664285,
+   "moves_replaced": 26,
+   "symmetric_difference": 52
+  }
+ }
+}
