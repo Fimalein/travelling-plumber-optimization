@@ -1,5 +1,9 @@
 # Travelling Plumber Optimization | 旅する配管工の数理最適化
 
+## Paper draft / 論文草稿
+
+[「旅する配管工」の最適経路（草稿 v0.1）](paper/travelling-plumber.md) · [PDF](paper/travelling-plumber.pdf) — 第1報の最適経路を本編、第2–32報を補足とした構成。
+
 ## Research reports / 研究報告
 
 [研究報告一覧（第1–32報）](research/reports/README.md) · [第1–18報の統合概要](research/reports/integrated-v1-18.md) · [第19報：最小計測証明](research/reports/vol19.md) · [第20報：問い合わせ戦略比較](research/reports/vol20.md) · [第21報：競合再利用](research/reports/vol21.md) · [第22報：計測費用最適化](research/reports/vol22.md) · [第23報：最適適応方策](research/reports/vol23.md) · [第24報：状態縮約](research/reports/vol24.md) · [第25報：先読み方策](research/reports/vol25.md) · [第26報：Anytime探索](research/reports/vol26.md) · [第27報：上下界強化](research/reports/vol27.md) · [第28報：選択的界強化](research/reports/vol28.md) · [第29報：Bellman感度解析](research/reports/vol29.md) · [第30報：感度誘導型探索](research/reports/vol30.md) · [第31報：差分更新と頻度制御](research/reports/vol31.md) · [第32報：別問題集合・実時間検証](research/reports/vol32.md)
