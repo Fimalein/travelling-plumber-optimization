@@ -15,3 +15,4 @@ ol li{font-size:9.5pt;line-height:1.5;margin-bottom:.3em}
 code{font-size:9pt}
 math[display=block]{margin:.8em 0}
 p:has(+ table){break-after:avoid;margin-bottom:.2em}
+th,td{white-space:nowrap}
