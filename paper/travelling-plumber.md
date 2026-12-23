@@ -1,7 +1,7 @@
 ---
 title: "「旅する配管工」の最適経路"
 subtitle: "マリオカート ワールド30コース巡回の有向ハミルトン路による定式化と求解"
-author: "（著者名未記入）"
+author: "仲本 桃花"
 date: "Technical Report v1.0（査読なし）/ 2026-12-23"
 lang: ja
 ---
