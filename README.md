@@ -2,7 +2,7 @@
 
 ## Technical report / 技報
 
-[「旅する配管工」の最適経路（Technical Report v1.0、査読なし）](paper/travelling-plumber.md) · [PDF](paper/travelling-plumber.pdf) — 第1報の最適経路を本編、第2–32報を補足とした構成。主結果は [`paper/verify/solve.py`](paper/verify/solve.py) で再計算済み（第三者の時間表は同梱しない）。
+[「旅する配管工」の最適経路（Technical Report v1.1、査読なし）](paper/travelling-plumber.md) · [PDF](paper/travelling-plumber.pdf) — 第1報の最適経路を本編、第2–32報を補足とした構成。主結果とデータのばらつきに対する頑健性は [`paper/verify/`](paper/verify/) で再計算済み（第三者の時間表は同梱しない）。
 
 ## Research reports / 研究報告
 

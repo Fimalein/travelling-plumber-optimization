@@ -7,7 +7,7 @@ AVERAGE.csv is the "Average" sheet of the community timing table (reference [6] 
 paper) exported as CSV. The table is third-party data and is not redistributed here.
 
 Model: rows are origins, columns are destinations, values are divided by 60 to get
-seconds, the unlabeled last row holds the first-race costs. Sentinels (9999999), errors
+seconds, the unlabeled last row holds the first-race costs (the "Solo Tracks" sheet). Sentinels (9999999), errors
 and the diagonal are forbidden. Rainbow Road is the finish and not a start candidate.
 Method: degree-constrained 0-1 program (HiGHS via SciPy) with subtour elimination
 constraints added lazily until the solution is a single cycle.
@@ -51,7 +51,8 @@ def solve(names, arcs, start=None, excluded=()):
         res = milp(c, constraints=LinearConstraint(np.array(rows), lo, hi), integrality=np.ones(len(keys)),
                    bounds=Bounds(0, 1), options={"mip_rel_gap": 0.0})
         solves += 1
-        if res.x is None: return None, None, solves
+        if res.status == 2: return None, None, solves          # proven infeasible
+        if res.status != 0: raise RuntimeError(f"solver stopped without a proof: {res.message}")
         nxt = {a[0]: a[1] for a, x in zip(keys, res.x) if x > 0.5}
         seen, cycles = set(), []
         for v in nodes:
@@ -74,6 +75,7 @@ if __name__ == "__main__":
     moves = [a for a in arcs if a[0] != START]
     out = {"courses": len(names), "directed_connections": len(moves), "first_race_arcs": len(arcs) - len(moves),
            "arcs_into_finish": [a[0] for a in moves if a[1] == FINISH]}
+    assert (len(names), len(moves), len(arcs) - len(moves)) == (30, 202, 29), "unexpected table shape"
     t = time.perf_counter(); best, route, n = solve(names, arcs); dt = time.perf_counter() - t
     out["optimum"] = {"seconds": round(best, 6), "route": route, "ip_solves": n, "wall_seconds": round(dt, 3),
                       "first_race": round(arcs[(START, route[0])], 6)}
