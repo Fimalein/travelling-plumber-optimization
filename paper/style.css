@@ -17,3 +17,6 @@ math[display=block]{margin:.8em 0}
 p:has(+ table){break-after:avoid;margin-bottom:.2em}
 th,td{white-space:nowrap}
 td code,li code{word-break:break-all}
+figure{margin:1.2em 0;text-align:center;break-inside:avoid}
+figure img{width:100%;height:auto}
+figcaption{font-size:9.5pt;line-height:1.5;text-align:left;margin-top:.4em}
